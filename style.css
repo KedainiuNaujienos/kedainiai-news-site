@@ -339,6 +339,14 @@ summary:focus-visible {
   color: var(--soft);
 }
 
+/* "Rytoj – 7 renginiai →" once today's events are over: the evening's way on */
+.empty .next-day {
+  display: inline-block;
+  margin-top: .35rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
 /* ---------- event card ---------- */
 
 .card {
