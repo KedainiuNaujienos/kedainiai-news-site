@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60bd18359a6516a2@renginiaikedainiuose.lt
+DTSTAMP:20261203T101904Z
+DTSTART:20261205T110000Z
+DTEND:20261205T130000Z
+SUMMARY:Kalėdų eglės įžiebimas
+LOCATION:Didžiosios Rinkos a.
+URL:https://www.kedainiukulturoscentras.lt/renginiai/kaledu-egles-iziebimas
+ 1/
+DESCRIPTION:Daugiau: https://www.kedainiukulturoscentras.lt/renginiai/kaled
+ u-egles-iziebimas1/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kalėdų eglės įžiebimas
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

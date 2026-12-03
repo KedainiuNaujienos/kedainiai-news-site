@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3caf87ae638442a2@renginiaikedainiuose.lt
+DTSTAMP:20261203T101904Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Šviesų festivalis ŠVIESOS KRONIKOS
+LOCATION:- 2026 gruodžio 06 d. 18:00 Kėdainių senamiestis\, - Kėdainių
+  senamiestis
+URL:https://www.kedainiukulturoscentras.lt/renginiai/sviesu-festivalis-svie
+ sos-kronikos/
+DESCRIPTION:Renginio adresas - Kėdainių senamiestis Renginio organizatori
+ us - Kėdainių kultūros centras Gruodžio 5 ir 6 dienomis kviečiame į 
+ vakarinį pasivaikščiojimą po Kėdainių senamiestį. Dviem vakarams jo
+  gatvės ir erdvės taps šviesos\, garso ir istorijų scena po atviru dan
+ gumi. Keliaudami nuo vienos šviesos stotelės prie kitos\, atrasite\, kai
+ p Kėdainių istorija susitinka su šiandienos kultūra ir žvilgsniu į a
+ teitį.\n\nDaugiau: https://www.kedainiukulturoscentras.lt/renginiai/svies
+ u-festivalis-sviesos-kronikos/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Šviesų festivalis ŠVIESOS KRONIKOS
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

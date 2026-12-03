@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /ics/
+Sitemap: https://renginiaikedainiuose.lt/sitemap.xml

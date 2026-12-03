@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:55928dd8ebb050f1@renginiaikedainiuose.lt
+DTSTAMP:20261203T101904Z
+DTSTART:20261231T213000Z
+DTEND:20261231T230000Z
+SUMMARY:Naujųjų Metų sutikimo šventė Didžiosios Rinkos aikštėje
+LOCATION:Kėdainių Didžiosios Rinkos aikštė\, - Didžiosios Rinkos a.\,
+  Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/naujuju-metu-sutikimo-svente-didzios
+ ios-rinkos-aiksteje/event-9757
+DESCRIPTION:Renginio adresas - Didžiosios Rinkos a.\, Kėdainiai Renginio 
+ organizatorius - Kėdainių kultūros centras *Nemokamas renginys\n\nDaugi
+ au: https://kedainiai.lt/renginiai/244/naujuju-metu-sutikimo-svente-didzio
+ sios-rinkos-aiksteje/event-9757
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Naujųjų Metų sutikimo šventė Didžiosios Rinkos aikštėje
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

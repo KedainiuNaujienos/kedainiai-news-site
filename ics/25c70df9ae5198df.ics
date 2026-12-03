@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:25c70df9ae5198df@renginiaikedainiuose.lt
+DTSTAMP:20261203T101904Z
+DTSTART:20261206T160000Z
+DTEND:20261206T170000Z
+SUMMARY:Lančiūnavos Kalėdų eglės įžiebimo šventė
+LOCATION:Lančiūnavos skyrius\, - Aukštuvių g. 4\, Lančiūnavos k.\, K
+ ėdainių r.
+URL:https://www.kedainiukulturoscentras.lt/renginiai/lanciunavos-kaledu-egl
+ es-iziebimo-svente/
+DESCRIPTION:Renginys nemokamas.\n\nDaugiau: https://www.kedainiukulturoscen
+ tras.lt/renginiai/lanciunavos-kaledu-egles-iziebimo-svente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lančiūnavos Kalėdų eglės įžiebimo šventė
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

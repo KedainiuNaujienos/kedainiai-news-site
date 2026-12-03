@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cc44d46f5f530922@renginiaikedainiuose.lt
+DTSTAMP:20261203T101904Z
+DTSTART:20261231T170000Z
+DTEND:20261231T190000Z
+SUMMARY:DINAMIKA – Laimingų naujų!
+LOCATION:Kėdainių arena\, - J. Basanavičiaus 1A\, Kėdainiai
+URL:https://kedainiuarena.lt/renginiai/dinamika-laimingu-nauju/?occurrence=
+ 2026-12-31
+DESCRIPTION:Bilietai: https://kakava.lt/renginys/dinamika-laimingu-nauju/12
+ 588/26479 Kur sutiksi Naujuosius? Šiemet Kėdainiuose šio klausimo kilti
+  tikrai neturėtų — gruodžio 31 d. visi keliai veda į legendinės\, a
+ uksinėmis raidėmis Lietuvos muzikos istorijoje įrašytos grupės DINAMI
+ KA koncertą Kėdainių arenoje! Prieš kelerius metus grupė DINAMIKA sug
+ rįžo į didžiąsias Lietuvos scenas\, ir šis sugrįžimas sprogo tarsi
+  ryškiausias fejerverkas. Išparduotos arenos\, tūkstančiai gerbėjų\,
+  koncertai Lietuvoje\n\nDaugiau: https://kedainiuarena.lt/renginiai/dinami
+ ka-laimingu-nauju/?occurrence=2026-12-31
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:DINAMIKA – Laimingų naujų!
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

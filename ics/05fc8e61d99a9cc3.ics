@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:05fc8e61d99a9cc3@renginiaikedainiuose.lt
+DTSTAMP:20261203T101904Z
+DTSTART:20261231T170000Z
+DTEND:20261231T190000Z
+SUMMARY:Naujieji Metai “Senojoje Smilgoje”
+LOCATION:Viešbutis-restoranas „Senoji Smilga“\, Senoji g. 16\, Kėdain
+ iai
+URL:https://www.kaveikti.lt/renginys/naujieji-metai-senojoje-smilgoje
+DESCRIPTION:Daugiau: https://www.kaveikti.lt/renginys/naujieji-metai-senojo
+ je-smilgoje
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Naujieji Metai “Senojoje Smilgoje”
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

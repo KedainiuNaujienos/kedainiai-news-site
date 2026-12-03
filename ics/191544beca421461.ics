@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:191544beca421461@renginiaikedainiuose.lt
+DTSTAMP:20261203T101904Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:ABBA is Calling | Sandra Lebrikaitė
+LOCATION:Kėdainių kultūros centras
+URL:https://allevents.lt/koncertai/kedainiai/kedainiu-kulturos-centras/1604
+ 76-koncertas-abba-is-calling-sandra-lebrikaite-kedainiai-2027-bilietai
+DESCRIPTION:Daugiau: https://allevents.lt/koncertai/kedainiai/kedainiu-kult
+ uros-centras/160476-koncertas-abba-is-calling-sandra-lebrikaite-kedainiai-
+ 2027-bilietai
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ABBA is Calling | Sandra Lebrikaitė
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

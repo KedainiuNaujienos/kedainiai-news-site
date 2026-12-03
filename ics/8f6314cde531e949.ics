@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8f6314cde531e949@renginiaikedainiuose.lt
+DTSTAMP:20261203T101904Z
+DTSTART:20261206T140000Z
+DTEND:20261206T230000Z
+SUMMARY:NIJOLĖ NARMONTAITĖ IR ARNAS ŠVILPAUSKAS „MADINGA PORA“
+LOCATION:Kėdainių kultūros centras\, - J. Basanavičiaus 24\, Kėdainiai
+  *Bilietai ir daugiau informacijos JI – vyresnė ir turtinga\, JIS – j
+ aunas ir tik gražus. Ar meilė įmanoma? Viskas apie vyrus ir moteris. Ne
+ praraskite progos pasijuokti ir padainuoti kartu su Nijole Narmontaite ir 
+ Arnu Švilpausku.
+URL:https://www.kedainiukulturoscentras.lt/renginiai/nijole-narmontaite-ir-
+ arnas-svilpauskas-madinga-pora1/
+DESCRIPTION:Renginio organizatorius - VšĮ „Baltas ekranas" Renginio adr
+ esas - J. Basanavičiaus 24\, Kėdainiai *Bilietai ir daugiau informacijos
+  JI – vyresnė ir turtinga\, JIS – jaunas ir tik gražus. Ar meilė į
+ manoma? Viskas apie vyrus ir moteris. Nepraraskite progos pasijuokti ir pa
+ dainuoti kartu su Nijole Narmontaite ir Arnu Švilpausku.\n\nDaugiau: http
+ s://www.kedainiukulturoscentras.lt/renginiai/nijole-narmontaite-ir-arnas-s
+ vilpauskas-madinga-pora1/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:NIJOLĖ NARMONTAITĖ IR ARNAS ŠVILPAUSKAS „MADINGA PORA“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

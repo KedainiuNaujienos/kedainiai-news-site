@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f8b4609dc083ae9e@renginiaikedainiuose.lt
+DTSTAMP:20261203T101904Z
+DTSTART:20261204T160000Z
+DTEND:20261204T170000Z
+SUMMARY:Labūnavos Kalėdų eglės įžiebimo šventė
+LOCATION:Labūnavos skyrius\, Barupės g. 6
+URL:https://www.kedainiukulturoscentras.lt/renginiai/labunavos-kaledu-egles
+ -iziebimo-svente/
+DESCRIPTION:Renginys nemokamas.\n\nDaugiau: https://www.kedainiukulturoscen
+ tras.lt/renginiai/labunavos-kaledu-egles-iziebimo-svente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Labūnavos Kalėdų eglės įžiebimo šventė
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
