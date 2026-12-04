@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2ed36570458996fe@renginiaikedainiuose.lt
+DTSTAMP:20261204T221838Z
+DTSTART:20261205T100000Z
+DTEND:20261205T110000Z
+SUMMARY:Tarptautinė šiuolaikinio meno trienalė „Dialogai“. Turas po 
+ I dalie sekspoziciją
+LOCATION:Janinos Monkutės - Marks muziejus-galerija\, - J. Basanavičiaus 
+ g. 45\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/tarptautine-siuolaikinio-meno-triena
+ le-dialogai.-turas-po-i-dalie-sekspozicija/event-9789
+DESCRIPTION:Renginio adresas - J. Basanavičiaus g. 45\, Kėdainiai Rengini
+ o organizatorius - Janinos Monkutės - Marks muziejus-galerija *Lankymas n
+ emokamas\n\nDaugiau: https://kedainiai.lt/renginiai/244/tarptautine-siuola
+ ikinio-meno-trienale-dialogai.-turas-po-i-dalie-sekspozicija/event-9789
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tarptautinė šiuolaikinio meno trienalė „Dialogai“. Turas
+  po I dalie sekspoziciją
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
