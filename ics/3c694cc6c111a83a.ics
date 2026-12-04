@@ -5,20 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3c694cc6c111a83a@renginiaikedainiuose.lt
-DTSTAMP:20261203T221843Z
+DTSTAMP:20261204T101914Z
 DTSTART:20261227T080000Z
 DTEND:20261227T130000Z
 SUMMARY:Nemokamas muziejų lankymas
-LOCATION:Kėdainių krašto muziejus\, Daugiakultūris centras\, 1863 metų
-  sukilimo muziejus Paberžėje\, kunigaikščių Radvilų mauzoliejus\, - 
- Didžioji g. 19\, Kėdainiai
+LOCATION:Kėdainių krašto muziejaus padaliniai
 URL:https://kedainiai.lt/renginiai/244/nemokamas-muzieju-lankymas/event-973
  2
-DESCRIPTION:Renginio adresas - Didžioji g. 19\, Kėdainiai Renginio organi
- zatorius - Kėdainių krašto muziejus Kiekvieno mėnesio paskutinį sekma
- dienį Kėdainių krašto muziejuje bei jo padaliniuose lankykitės nemoka
- mai\n\nDaugiau: https://kedainiai.lt/renginiai/244/nemokamas-muzieju-lanky
- mas/event-9732
+DESCRIPTION:Renginio organizatorius - Kėdainių krašto muziejus Kiekvieno
+  mėnesio paskutinį sekmadienį Kėdainių krašto muziejuje bei jo padal
+ iniuose lankykitės nemokamai\n\nDaugiau: https://kedainiai.lt/renginiai/2
+ 44/nemokamas-muzieju-lankymas/event-9732
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Nemokamas muziejų lankymas

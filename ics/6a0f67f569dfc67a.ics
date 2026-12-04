@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:6a0f67f569dfc67a@renginiaikedainiuose.lt
-DTSTAMP:20261203T221843Z
+DTSTAMP:20261204T101914Z
 DTSTART:20261215T160000Z
 DTEND:20261215T170000Z
 SUMMARY:Vilainių seniūnijos Padėkos vakaras „Dėkingumas\, skambantis 
@@ -16,9 +16,15 @@ URL:https://kedainiai.lt/renginiai/244/vilainiu-seniunijos-padekos-vakaras-
  dekingumas-skambantis-sirdyje/event-9784
 DESCRIPTION:Renginio adresas - Parko g. 6\, Vilainiai\, Vilainių sen.\, K
  ėdainių r. Renginio organizatorius - Kėdainių kultūros centro Vilaini
- ų skyrius *Nemokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/
- 244/vilainiu-seniunijos-padekos-vakaras-dekingumas-skambantis-sirdyje/even
- t-9784
+ ų skyrius *Nemokamas renginys Artėjant gražiausioms metų šventėms\, 
+ kviečiame į ypatingą vakarą\, kupiną dėkingumo\, pagarbos\, bendryst
+ ės ir muzikos. Šį vakarą nuoširdžiai dėkosime žmonėms\, kurie sav
+ o idėjomis\, iniciatyvomis\, gerais darbais ir pastangomis nuolat priside
+ da prie Vilainių seniūnijos bei Kėdainių kultūros centro Vilainių sk
+ yriaus gyvenimo\, negailėdami savo laisvalaikio\, jėgų ir energijos. Ž
+ monėms\, kurių dėka mūsų kraštas tampa gyvesnis\, gražesnis ir…\n
+ \nDaugiau: https://kedainiai.lt/renginiai/244/vilainiu-seniunijos-padekos-
+ vakaras-dekingumas-skambantis-sirdyje/event-9784
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Vilainių seniūnijos Padėkos vakaras „Dėkingumas\, skamban

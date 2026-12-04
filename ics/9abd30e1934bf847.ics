@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9abd30e1934bf847@renginiaikedainiuose.lt
+DTSTAMP:20261204T101914Z
+DTSTART:20261205T100000Z
+DTEND:20261205T110000Z
+SUMMARY:Ekskursija „Iki naujo susitikimo\, muziejau!“
+LOCATION:Kėdainių krašto muziejus
+URL:https://kedainiai.lt/renginiai/244/ekskursija-iki-naujo-susitikimo-muzi
+ ejau/event-9787
+DESCRIPTION:Kėdainių krašto muziejuje prasideda pasiruošimas naujoms nu
+ olatinėms ekspozicijoms\, todėl nuo gruodžio 9 d. muziejus laikinai už
+ vers duris. Prieš prasidedant pokyčiams\, gruodžio 5 d. 12 val. lankyto
+ jų lauksime ekskursijoje „Iki naujo susitikimo\, muziejau!“\, kurią 
+ ves muziejaus gidė Edita Mongirdaitė. Tai bus proga dar kartą pasivaik
+ ščioti po muziejaus sales ir susitikti su muziejumi tokiu\, kokį jį pa
+ žinojome iki šiol. Nuo 2027 m. sausio 6 d. muziejus vėl atvers duris\, 
+ tačiau iki darbų pabaigos lankytojams bus prieinama tik dalis ekspozicij
+ ų. Apie tai plačiau…\n\nDaugiau: https://kedainiai.lt/renginiai/244/ek
+ skursija-iki-naujo-susitikimo-muziejau/event-9787
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ekskursija „Iki naujo susitikimo\, muziejau!“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

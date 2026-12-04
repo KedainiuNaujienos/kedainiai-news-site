@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f26d88c99b2c2278@renginiaikedainiuose.lt
-DTSTAMP:20261203T221843Z
+DTSTAMP:20261204T101914Z
 DTSTART:20261206T150000Z
 DTEND:20261206T200000Z
 SUMMARY:Šviesų festivalis „Šviesos kronikos“ Kėdainių senamiestyje
@@ -18,8 +18,8 @@ DESCRIPTION:Renginio adresas - Kėdainių senamiestis Renginio organizatori
   gatvės ir erdvės taps šviesos\, garso ir istorijų scena po atviru dan
  gumi. Keliaudami nuo vienos šviesos stotelės prie kitos\, atrasite\, kai
  p Kėdainių istorija susitinka su šiandienos kultūra ir žvilgsniu į a
- teitį.\n\nDaugiau: https://kedainiai.lt/renginiai/244/sviesu-festivalis-s
- viesos-kronikos-kedainiu-senamiestyje/event-9634
+ teitį. Daugiau informacijos\n\nDaugiau: https://kedainiai.lt/renginiai/24
+ 4/sviesu-festivalis-sviesos-kronikos-kedainiu-senamiestyje/event-9634
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Šviesų festivalis „Šviesos kronikos“ Kėdainių senamies
