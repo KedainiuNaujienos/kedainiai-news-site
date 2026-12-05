@@ -4,13 +4,14 @@ PRODID:-//Renginiai Kedainiu Rajone//LT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:bc0850ce50448feb@renginiaikedainiuose.lt
-DTSTAMP:20261205T151505Z
+UID:b661177eb701edd5@renginiaikedainiuose.lt
+DTSTAMP:20261205T221821Z
 DTSTART:20261210T160000Z
 DTEND:20261210T180000Z
-SUMMARY:Miuziklas „Vėjo nublokšti“
+SUMMARY:Spalvingiausias metų miuziklas „Vėjo nublokšti“
 LOCATION:Kėdainių kultūros centras\, Kėdainiai
-URL:https://kedainiai.lt/renginiai/244/miuziklas-vejo-nubloksti/event-9109
+URL:https://www.kedainiukulturoscentras.lt/renginiai/spalvingiausias-metu-m
+ iuziklas-vejo-nubloksti/
 DESCRIPTION:Organizatorius - VšĮ „Muzikos turo pramogos” Adresas - J.
   Basanavičiaus 24\, Kėdainiai Bilietai ir daugiau informacijos Gruodžio
   10 d. 18:00 Kėdainių kultūros centre vyks spalvingiausio metų miuzikl
@@ -20,11 +21,11 @@ DESCRIPTION:Organizatorius - VšĮ „Muzikos turo pramogos” Adresas - J.
  ės istorija\, kurioje kiekvienas nori mylėti ir būti mylimas. Čia apju
  ngti gražiausi visų pamėgti pasauliniai ir lietuviški hitai\, gaivali
  škas temperamentas ir aistringi šokiai. Pasirodymo metu vėją…\n\nDau
- giau: https://kedainiai.lt/renginiai/244/miuziklas-vejo-nubloksti/event-91
- 09
+ giau: https://www.kedainiukulturoscentras.lt/renginiai/spalvingiausias-met
+ u-miuziklas-vejo-nubloksti/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Miuziklas „Vėjo nublokšti“
+DESCRIPTION:Spalvingiausias metų miuziklas „Vėjo nublokšti“
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
