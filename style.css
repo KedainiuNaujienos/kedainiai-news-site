@@ -442,7 +442,7 @@ summary:focus-visible {
 
 .title a:focus-visible { outline-offset: 2px; }
 
-/* "add to calendar": a rounded button with the words "Įtraukti į kalendorių" in
+/* "add to calendar": a rounded button with the words "Įtraukti į savo kalendorių" in
    the card's bottom-right corner (44 px tall to tap); it opens the event's .ics
    file. The icon is calendar.svg used as a mask, so it is drawn in the card's
    own colour in light and dark mode. */
