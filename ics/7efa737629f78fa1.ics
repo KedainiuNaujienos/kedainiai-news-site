@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7efa737629f78fa1@renginiaikedainiuose.lt
+DTSTAMP:20261206T101825Z
+DTSTART:20261210T160000Z
+DTEND:20261210T173000Z
+SUMMARY:Advento vakaras „ŠVIESOS BELAUKIANT“
+LOCATION:Vilainių skyrius\, Parko g. 6
+URL:https://www.kedainiukulturoscentras.lt/renginiai/advento-vakaras-svieso
+ s-belaukiant/
+DESCRIPTION:Renginys nemokamas.\n\nDaugiau: https://www.kedainiukulturoscen
+ tras.lt/renginiai/advento-vakaras-sviesos-belaukiant/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Advento vakaras „ŠVIESOS BELAUKIANT“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

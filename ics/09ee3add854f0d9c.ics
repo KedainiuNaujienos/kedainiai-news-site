@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:09ee3add854f0d9c@renginiaikedainiuose.lt
+DTSTAMP:20261206T101825Z
+DTSTART:20261212T110000Z
+DTEND:20261212T120000Z
+SUMMARY:Kūrybinės dirbtuvėlės „Kalėdinių dekoracijų gaminimas“
+LOCATION:Nociūnų skyrius\, - Pėdžių g. 19\, Nociūnų k.\, Pelėdnagi
+ ų sen.\, Kėdainių r.
+URL:https://www.kedainiukulturoscentras.lt/renginiai/kurybines-dirbtuveles-
+ kalediniu-dekoraciju-gaminimas/
+DESCRIPTION:Renginys nemokamas.\n\nDaugiau: https://www.kedainiukulturoscen
+ tras.lt/renginiai/kurybines-dirbtuveles-kalediniu-dekoraciju-gaminimas/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kūrybinės dirbtuvėlės „Kalėdinių dekoracijų gaminimas
+ “
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
