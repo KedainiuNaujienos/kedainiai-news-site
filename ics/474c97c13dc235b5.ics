@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:474c97c13dc235b5@renginiaikedainiuose.lt
+DTSTAMP:20261206T221807Z
+DTSTART:20270107T160000Z
+DTEND:20270107T180000Z
+SUMMARY:Spektaklis PAMOKA. E.Ionesco (rež. R.Kazlas)
+LOCATION:Kėdainių kultūros centras\, - J. Basanavičiaus 24\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/spektaklis-pamoka.-e.ionesco-rez.-r.
+ kazlas/event-9494
+DESCRIPTION:Renginio adresas - J. Basanavičiaus 24\, Kėdainiai Renginio o
+ rganizatorius - VšĮ „Teatro dienos“ *Bilietai ir daugiau informacijo
+ s Švietimo\, mokslo\, kultūros ir sveikatos misterija**\, mokymo drama\,
+  komedija\, tragedija\, terapija ir vikipedija*** bei kitas absurdas**** 
+ – premjeriniame spektaklyje „Pamoka“. Pagal to paties pavadinimo pra
+ ncūzų dramaturgo Eugene Ionesco pjesę. Spektaklis – „Pamoka“\, no
+ rintiems sužinoti su kuo valgyta (ir vis dar valgoma) kreida. Be atokvėp
+ io ir pertraukos... „Pamokos“ trukmė priklausys nuo mokinės arba mok
+ inio žinių\, gabumų\, noro arba nenoro mokytis ir nuo mokytojo…\n\nDa
+ ugiau: https://kedainiai.lt/renginiai/244/spektaklis-pamoka.-e.ionesco-rez
+ .-r.kazlas/event-9494
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spektaklis PAMOKA. E.Ionesco (rež. R.Kazlas)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

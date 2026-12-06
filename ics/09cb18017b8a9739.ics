@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:09cb18017b8a9739@renginiaikedainiuose.lt
+DTSTAMP:20261206T221807Z
+DTSTART:20261212T150000Z
+DTEND:20261212T160000Z
+SUMMARY:Kūrybinės dirbtuvės „Kalėdinio vainiko pynimas ir dekoravimas
+ “
+LOCATION:Labūnavos skyrius\, Barupės g. 6
+URL:https://www.kedainiukulturoscentras.lt/renginiai/kurybines-dirbtuves-ka
+ ledinio-vainiko-pynimas-ir-dekoravimas/
+DESCRIPTION:Renginys nemokamas.\n\nDaugiau: https://www.kedainiukulturoscen
+ tras.lt/renginiai/kurybines-dirbtuves-kaledinio-vainiko-pynimas-ir-dekorav
+ imas/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kūrybinės dirbtuvės „Kalėdinio vainiko pynimas ir dekorav
+ imas“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
