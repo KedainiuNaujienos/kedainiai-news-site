@@ -4,11 +4,11 @@ PRODID:-//Renginiai Kedainiu Rajone//LT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fe10bc270bcdcc72@renginiaikedainiuose.lt
-DTSTAMP:20261206T221807Z
+UID:3f1a820cba0d8470@renginiaikedainiuose.lt
+DTSTAMP:20261207T101823Z
 DTSTART:20261212T160000Z
 DTEND:20261212T170000Z
-SUMMARY:Teatro komedija „Į darbą kaip į šventę“
+SUMMARY:Teatro komedija „Į darbą kaip į šventę“ | N16
 LOCATION:Kėdainių kultūros centras\, - J. Basanavičiaus 24\, Kėdainiai
   *Bilietai i r daugiau informacijos Režisierius – Ričardas Vitkaitis V
  aidina: Aušra Štukytė\, Neringa Varnelytė\, Andrius Bialobžeskis arba
@@ -18,8 +18,8 @@ LOCATION:Kėdainių kultūros centras\, - J. Basanavičiaus 24\, Kėdainiai
  ūti kitaip? Šį kartą AKTORIŲ teatras Jums pristato labai darbingą\, 
  bet tuo pačiu ir atpalaiduojančią komediją Į DARBĄ KAIP Į ŠVENTĘ\
  , pagal prancūzų autorės Isabelle Grolier pjesę „Laimingi darbe“.
-URL:https://kedainiai.lt/renginiai/244/teatro-komedija-i-darba-kaip-i-svent
- e/event-9489
+URL:https://www.kedainiukulturoscentras.lt/renginiai/teatro-komedija-i-darb
+ a-kaip-i-svente-n16/
 DESCRIPTION:Renginio organizatorius - MB \,\,Scenos profesionalai” Rengin
  io adresas - J. Basanavičiaus 24\, Kėdainiai *Bilietai i r daugiau infor
  macijos Režisierius – Ričardas Vitkaitis Vaidina: Aušra Štukytė\, N
@@ -29,11 +29,11 @@ DESCRIPTION:Renginio organizatorius - MB \,\,Scenos profesionalai” Rengin
  a\, o pinigų uždirbimo vieta. Ar galėtų būti kitaip? Šį kartą AKTO
  RIŲ teatras Jums pristato labai darbingą\, bet tuo pačiu ir atpalaiduoj
  ančią komediją Į DARBĄ KAIP Į ŠVENTĘ\, pagal prancūzų…\n\nDaug
- iau: https://kedainiai.lt/renginiai/244/teatro-komedija-i-darba-kaip-i-sve
- nte/event-9489
+ iau: https://www.kedainiukulturoscentras.lt/renginiai/teatro-komedija-i-da
+ rba-kaip-i-svente-n16/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Teatro komedija „Į darbą kaip į šventę“
+DESCRIPTION:Teatro komedija „Į darbą kaip į šventę“ | N16
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
