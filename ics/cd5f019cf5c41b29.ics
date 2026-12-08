@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cd5f019cf5c41b29@renginiaikedainiuose.lt
+DTSTAMP:20261208T101815Z
+DTSTART:20261212T140000Z
+DTEND:20261212T160000Z
+SUMMARY:Kalėdų senelio rezidencija
+LOCATION:M. Daukšos viešosios bibliotekos vaikų ir jaunimo skyrius
+URL:https://www.kedainiukulturoscentras.lt/renginiai/kaledu-senelio-reziden
+ cija2-copy/
+DESCRIPTION:Daugiau: https://www.kedainiukulturoscentras.lt/renginiai/kaled
+ u-senelio-rezidencija2-copy/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kalėdų senelio rezidencija
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
