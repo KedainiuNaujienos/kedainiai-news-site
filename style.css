@@ -579,8 +579,8 @@ summary:focus-visible {
 
 @media (min-width: 56rem) {
   .cal-months { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  /* a month page: its one month, not stretched over the whole width */
-  .month-cal .cal-months { grid-template-columns: minmax(0, 36rem); }
+  /* a month page: its one month as wide as the event cards below it */
+  .month-cal .cal-months { grid-template-columns: minmax(0, 1fr); }
 }
 
 .month-cal { padding-bottom: 1.5rem; }
