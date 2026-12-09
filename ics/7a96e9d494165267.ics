@@ -4,19 +4,19 @@ PRODID:-//Renginiai Kedainiu Rajone//LT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:f360965e0d85a850@renginiaikedainiuose.lt
-DTSTAMP:20261208T221803Z
+UID:7a96e9d494165267@renginiaikedainiuose.lt
+DTSTAMP:20261209T101802Z
 DTSTART:20261212T120000Z
 DTEND:20261212T130000Z
 SUMMARY:Kalėdinės kūrybinės dirbtuvėlės
-LOCATION:M.Daukšos viešosios bibliotekos Vaikų ir jaunimo skyrius\, - Di
- džiosios Rinkos a. 4\, Kėdainiai
-URL:https://kedainiai.lt/renginiai/244/kaledines-kurybines-dirbtuveles/even
- t-9749
+LOCATION:M. Daukšos viešosios bibliotekos vaikų ir jaunimo skyrius\, - D
+ idžiosios Rinkos a. 4\, Kėdainiai
+URL:https://www.kedainiukulturoscentras.lt/renginiai/kaledines-kurybines-di
+ rbtuveles/
 DESCRIPTION:Renginio adresas - Didžiosios Rinkos a. 4\, Kėdainiai Rengini
  o organizatorius - Kėdainių kultūros centras Registracija tel. +370 652
-  26793 *Nemokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/244/
- kaledines-kurybines-dirbtuveles/event-9749
+  26793 *Nemokamas renginys\n\nDaugiau: https://www.kedainiukulturoscentras
+ .lt/renginiai/kaledines-kurybines-dirbtuveles/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Kalėdinės kūrybinės dirbtuvėlės
