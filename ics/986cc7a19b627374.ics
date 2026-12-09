@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:986cc7a19b627374@renginiaikedainiuose.lt
+DTSTAMP:20261209T221802Z
+DTSTART:20270110T150000Z
+DTEND:20270110T160000Z
+SUMMARY:Baleto pasaka visai šeimai „Spragtukas“
+LOCATION:Kėdainių kultūros centras\, - J. Basanavičiaus 24\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/baleto-pasaka-visai-seimai-spragtuka
+ s/event-9641
+DESCRIPTION:Renginio adresas - J. Basanavičiaus 24\, Kėdainiai Renginio o
+ rganizatorius - VŠĮ Baletas jums *Bilietai ir daugiau informacijos Kvie
+ čiame visą šeimą į stebuklingą baleto pasaką „Spragtukas“\, suk
+ urtą pagal visiems gerai žinomą istoriją ir skambant pasauliniu šedev
+ ru tapusiai Piotro Čaikovskio muzikai. Šįkart „Spragtukas“ – leng
+ vas\, spalvingas ir specialiai jauniausiam žiūrovui pritaikytas spektakl
+ is. Pasakotojo vedama istorija\, baleto šokis ir įspūdingos šiuolaikin
+ ės vizualizacijos padės mažiesiems sekti siužetą ir neleis nuobodžia
+ uti net patiems mažiausiems žiūrovams. Scenoje pasirodys…\n\nDaugiau:
+  https://kedainiai.lt/renginiai/244/baleto-pasaka-visai-seimai-spragtukas/
+ event-9641
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Baleto pasaka visai šeimai „Spragtukas“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
