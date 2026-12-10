@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:be410d814f50bd81@renginiaikedainiuose.lt
+DTSTAMP:20261210T101809Z
+DTSTART:20261217T140000Z
+DTEND:20261217T150000Z
+SUMMARY:Tarptautinė trumpametražių filmų diena. Animacinių filmų prog
+ rama „Trumpa\, bet diena: kai stebuklai atgyja“
+LOCATION:Kėdainių kultūros centro Nociūnų skyrius\, - Pėdžių g. 19\
+ , Nociūnų k.\, Pelėdnagių sen.\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/tarptautine-trumpametraziu-filmu-die
+ na.-animaciniu-filmu-programa-trumpa-bet-diena-kai-stebuklai-atgyja/event-
+ 9791
+DESCRIPTION:Renginio adresas - Pėdžių g. 19\, Nociūnų k.\, Pelėdnagi
+ ų sen.\, Kėdainių r. Renginio organizatorius - Kėdainių kultūros cen
+ tro Nociūnų skyrius *Nemokamas renginys Mažieji kino mylėtojai\, leisk
+ imės į trumpųjų filmų pasaulį! Švęskime Tarptautinę trumpametraž
+ ių filmų dieną su ypatinga animacinių filmų programa „Trumpa\, bet 
+ diena: kai stebuklai atgyja“. Ši programa kviečia mažuosius žiūrovu
+ s leistis į spalvingą\, netikėtų nuotykių ir stebuklų kupiną kelion
+ ę. Filmuose atgyja kasdieniai daiktai\, išdykauja trintukai ir popieriau
+ s lapai\, o muzika atveria duris į paslaptingus pasaulius. Programa skirt
+ a…\n\nDaugiau: https://kedainiai.lt/renginiai/244/tarptautine-trumpametr
+ aziu-filmu-diena.-animaciniu-filmu-programa-trumpa-bet-diena-kai-stebuklai
+ -atgyja/event-9791
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tarptautinė trumpametražių filmų diena. Animacinių filmų 
+ programa „Trumpa\, bet diena: kai stebuklai atgyja“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
