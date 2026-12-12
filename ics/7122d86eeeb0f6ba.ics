@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7122d86eeeb0f6ba@renginiaikedainiuose.lt
-DTSTAMP:20261212T145115Z
+DTSTAMP:20261212T150829Z
 DTSTART:20261220T120000Z
 DTEND:20261220T140000Z
 SUMMARY:Futsal Varžybos
-LOCATION:Kėdainių arena\, – J. Basanavičiaus g. 1A\, Kėdainiai
+LOCATION:Kėdainių arena\, J. Basanavičiaus g. 1A\, Kėdainiai
 URL:https://kedainiuarena.lt/renginiai/futsal-varzybos-2/?occurrence=2026-1
  2-20
 DESCRIPTION:Gruodžio 20 d. Kėdainių arenoje vyks Futsal A lygos rungtyn

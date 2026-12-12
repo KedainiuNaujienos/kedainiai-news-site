@@ -5,23 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:686a4489b7b64ee0@renginiaikedainiuose.lt
-DTSTAMP:20261212T145115Z
+DTSTAMP:20261212T150829Z
 DTSTART:20261217T160000Z
 DTEND:20261217T180000Z
 SUMMARY:Muzikinis spektaklis „Laisvi drugeliai“
-LOCATION:Kėdainių kultūros centras\, - J. Basanavičiaus 24\, Kėdainiai
-  * Bilietai ir daugiau informacijos Legendinis muzikinis spektaklis „Lai
- svi drugeliai“ atgimsta naujai — brandesnis\, muzikalesnis ir dar arti
- mesnis šiandienos žiūrovui. Tai istorija apie laisvę\, meilę ir drąs
- ą būti savimi\, tūkstančius žiūrovų privertusi juoktis\, susimąsty
- ti ir patikėti\, kad tikra laisvė prasideda nuo sprendimo gyventi savo g
- yvenimą. Šiame spektaklyje ypatingą emocinę patirtį kuria Manto Janka
- vičiaus gyvai atliekamos dainos. Daug kam gerai pažįstama daina „Drug
- eliai laisvi“\, tačiau ne visi žino\, kad ji buvo sukurta būtent spek
- takliui „Laisvi drugeliai“. Žinoma\, dainą išgirsite ir šiame past
- atyme – ji jau tapo neatsiejama spektaklio dalimi. Taip pat žiūrovai i
- šgirs ir naują Manto kūrybą\, kuri praturtins istoriją ir leis panirt
- i į personažų vidinį pasaulį.
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus 24\, Kėdainiai
 URL:https://www.kedainiukulturoscentras.lt/renginiai/muzikinis-spektaklis-l
  aisvi-drugeliai1/
 DESCRIPTION:Renginio organizatorius - Meno upė\, MB Renginio adresas - J. 

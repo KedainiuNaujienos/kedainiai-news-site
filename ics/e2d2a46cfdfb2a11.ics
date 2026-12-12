@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e2d2a46cfdfb2a11@renginiaikedainiuose.lt
-DTSTAMP:20261212T145115Z
+DTSTAMP:20261212T150829Z
 DTSTART:20261226T160000Z
 DTEND:20261226T190000Z
 SUMMARY:Padėkos vakaras „Kalėdinė simfonija“
-LOCATION:Kėdainių kultūros centro Labūnavos skyrius\, - Barupės g. 9\,
-  Labūnava\, Pelėdnagių sen.\, Kėdainių r.
+LOCATION:Kėdainių kultūros centro Labūnavos skyrius\, Barupės g. 9\, L
+ abūnava\, Pelėdnagių sen.\, Kėdainių r.
 URL:https://kedainiai.lt/renginiai/244/padekos-vakaras-kaledine-simfonija/e
  vent-9765
 DESCRIPTION:Renginio adresas - Barupės g. 9\, Labūnava\, Pelėdnagių sen

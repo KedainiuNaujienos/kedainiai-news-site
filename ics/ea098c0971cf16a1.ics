@@ -5,19 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ea098c0971cf16a1@renginiaikedainiuose.lt
-DTSTAMP:20261212T145115Z
+DTSTAMP:20261212T150829Z
 DTSTART:20261218T160000Z
 DTEND:20261218T200000Z
 SUMMARY:Lietuvos kultūros sostinės 2026 uždarymo renginys
-LOCATION:Kėdainių arena\, - J. Basanavičiaus 1A\, Kėdainiai *Renginys n
- emokamas Daugiau informacijos Radvilų laikų didybė\, nūdienos technolo
- gijų pulsas ir vis dar nežinomas rytojaus kodas\, kurį rašome šiandie
- n. Misterijoje „Ko nesapnavo Radvilos: Ateities Kodas“ dirbtinio intel
- ekto ir sparčiai besivystančių technologijų žvilgsnis į besikeičian
- tį miestą ir mus pačius. Jungiant skirtingus žanrus\, čia susitinka p
- raeitis\, dabartis ir ateitis\, kurios sąveikaudamos kartu kviečia perm
- ąstyti žmogų\, miestą ir simboliškai primena\, kad ateitį kuriame me
- s patys.
+LOCATION:Kėdainių arena\, J. Basanavičiaus 1A\, Kėdainiai
 URL:https://kedainiuarena.lt/renginiai/lietuvos-kulturos-sostines-2026-uzda
  rymo-renginys/?occurrence=2026-12-18
 DESCRIPTION:Nuo pradžios – Radvilų laikų didybės ir miesto ištakų\,

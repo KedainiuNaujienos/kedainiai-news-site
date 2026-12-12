@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ba37d851756ae4ca@renginiaikedainiuose.lt
-DTSTAMP:20261212T145115Z
+DTSTAMP:20261212T150829Z
 DTSTART:20261226T170000Z
 DTEND:20261226T200000Z
 SUMMARY:Kalėdos Kėdainiuose
-LOCATION:Kėdainių arena\, - J. Basanavičiaus 1A\, Kėdainiai
+LOCATION:Kėdainių arena\, J. Basanavičiaus 1A\, Kėdainiai
 URL:https://kedainiuarena.lt/renginiai/kaledos-kedainiuose/?occurrence=2026
  -12-26
 DESCRIPTION:Gruodžio 26-ąją susitikime ypatingame Kalėdiniame vakare K

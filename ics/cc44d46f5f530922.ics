@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cc44d46f5f530922@renginiaikedainiuose.lt
-DTSTAMP:20261212T145115Z
+DTSTAMP:20261212T150829Z
 DTSTART:20261231T170000Z
 DTEND:20261231T190000Z
 SUMMARY:DINAMIKA – Laimingų naujų!
-LOCATION:Kėdainių arena\, - J. Basanavičiaus 1A\, Kėdainiai
+LOCATION:Kėdainių arena\, J. Basanavičiaus 1A\, Kėdainiai
 URL:https://kedainiuarena.lt/renginiai/dinamika-laimingu-nauju/?occurrence=
  2026-12-31
 DESCRIPTION:Bilietai: https://kakava.lt/renginys/dinamika-laimingu-nauju/12
