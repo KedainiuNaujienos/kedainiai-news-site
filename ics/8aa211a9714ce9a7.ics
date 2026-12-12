@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8aa211a9714ce9a7@renginiaikedainiuose.lt
+DTSTAMP:20261212T145115Z
+DTSTART:20261220T120000Z
+DTEND:20261220T140000Z
+SUMMARY:Kėdainių literatų klubo VARSNA almanacho „Eilėdainiai“ suti
+ ktuvės
+LOCATION:Janinos Monkutės - Marks muziejus-galerija\, J. Basanavičiaus g.
+  45\, Kėdainiai
+DESCRIPTION:Kėdainių literatų klubo VARSNA almanacho „Eilėdainiai“ 
+ sutiktuvės. Muzikuos Laima Žilytė\, Jonas Stankevičius\, Liudas Taugin
+ as ir Darius Šulcas. Renginys nemokamas.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kėdainių literatų klubo VARSNA almanacho „Eilėdainiai“ 
+ sutiktuvės
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
