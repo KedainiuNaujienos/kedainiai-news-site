@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dd376b1f8e632aba@renginiaikedainiuose.lt
+DTSTAMP:20261212T101737Z
+DTSTART:20261215T160000Z
+DTEND:20261215T170000Z
+SUMMARY:Vilainių seniūnijos Padėkos vakaras „Dėkingumas\, skambantis 
+ širdyje“
+LOCATION:Vilainių skyrius\, Parko g. 6
+URL:https://www.kedainiukulturoscentras.lt/renginiai/vilainiu-seniunijos-pa
+ dekos-vakaras-dekingumas-skambantis-sirdyje/
+DESCRIPTION:Renginys nemokamas.\n\nDaugiau: https://www.kedainiukulturoscen
+ tras.lt/renginiai/vilainiu-seniunijos-padekos-vakaras-dekingumas-skambanti
+ s-sirdyje/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vilainių seniūnijos Padėkos vakaras „Dėkingumas\, skamban
+ tis širdyje“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

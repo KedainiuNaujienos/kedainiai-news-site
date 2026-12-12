@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:616253a22bb10bca@renginiaikedainiuose.lt
+DTSTAMP:20261212T101737Z
+DTSTART:20261214T160000Z
+DTEND:20261214T170000Z
+SUMMARY:Kūrybinės dirbtuvės „Kalėdinio atviruko gamyba“
+LOCATION:Labūnavos skyrius\, Barupės g. 6
+URL:https://www.kedainiukulturoscentras.lt/renginiai/kurybines-dirbtuves-ka
+ ledinio-atviruko-gamyba/
+DESCRIPTION:Renginys nemokamas.\n\nDaugiau: https://www.kedainiukulturoscen
+ tras.lt/renginiai/kurybines-dirbtuves-kaledinio-atviruko-gamyba/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kūrybinės dirbtuvės „Kalėdinio atviruko gamyba“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

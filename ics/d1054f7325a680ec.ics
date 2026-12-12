@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d1054f7325a680ec@renginiaikedainiuose.lt
+DTSTAMP:20261212T101737Z
+DTSTART:20261216T153000Z
+DTEND:20261216T163000Z
+SUMMARY:Kėdainių krašto kultūros premija 2026
+LOCATION:Kėdainių miesto rotušė\, - Didžioji g. 1\, Kėdainiai
+URL:https://www.kedainiukulturoscentras.lt/renginiai/kedainiu-krasto-kultur
+ os-premija-2026/
+DESCRIPTION:Renginio adresas - Didžioji g. 1\, Kėdainiai Renginio organiz
+ atorius - Kėdainių rajono savivaldybė *Renginys su kvietimais Šventės
+  metu - styginių kvarteto IPA ir solistės Guntos Gelgotės (sopranas) ko
+ ncertinė programa\n\nDaugiau: https://www.kedainiukulturoscentras.lt/reng
+ iniai/kedainiu-krasto-kulturos-premija-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kėdainių krašto kultūros premija 2026
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

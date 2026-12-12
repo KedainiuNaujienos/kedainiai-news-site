@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ba3052fcc45b62be@renginiaikedainiuose.lt
+DTSTAMP:20261212T101737Z
+DTSTART:20261213T143000Z
+DTEND:20261213T150000Z
+SUMMARY:Tiskūnų Kalėdų eglutės įžiebimo šventė
+LOCATION:Tiskūnų skyrius\, - Tiskūnų g. 7\, Tiskūnai\, Kėdainių r.
+URL:https://www.kedainiukulturoscentras.lt/renginiai/tiskunu-kaledu-eglutes
+ -iziebimo-svente/
+DESCRIPTION:Renginys nemokamas.\n\nDaugiau: https://www.kedainiukulturoscen
+ tras.lt/renginiai/tiskunu-kaledu-eglutes-iziebimo-svente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tiskūnų Kalėdų eglutės įžiebimo šventė
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

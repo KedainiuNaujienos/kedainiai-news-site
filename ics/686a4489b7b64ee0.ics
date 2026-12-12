@@ -4,8 +4,8 @@ PRODID:-//Renginiai Kedainiu Rajone//LT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:4e464e3637441ba8@renginiaikedainiuose.lt
-DTSTAMP:20261211T221741Z
+UID:686a4489b7b64ee0@renginiaikedainiuose.lt
+DTSTAMP:20261212T101737Z
 DTSTART:20261217T160000Z
 DTEND:20261217T180000Z
 SUMMARY:Muzikinis spektaklis „Laisvi drugeliai“
@@ -22,8 +22,8 @@ LOCATION:Kėdainių kultūros centras\, - J. Basanavičiaus 24\, Kėdainiai
  atyme – ji jau tapo neatsiejama spektaklio dalimi. Taip pat žiūrovai i
  šgirs ir naują Manto kūrybą\, kuri praturtins istoriją ir leis panirt
  i į personažų vidinį pasaulį.
-URL:https://kedainiai.lt/renginiai/244/muzikinis-spektaklis-laisvi-drugelia
- i/event-9032
+URL:https://www.kedainiukulturoscentras.lt/renginiai/muzikinis-spektaklis-l
+ aisvi-drugeliai1/
 DESCRIPTION:Renginio organizatorius - Meno upė\, MB Renginio adresas - J. 
  Basanavičiaus 24\, Kėdainiai * Bilietai ir daugiau informacijos Legendin
  is muzikinis spektaklis „Laisvi drugeliai“ atgimsta naujai — brandes
@@ -33,8 +33,8 @@ DESCRIPTION:Renginio organizatorius - Meno upė\, MB Renginio adresas - J.
  a nuo sprendimo gyventi savo gyvenimą. Šiame spektaklyje ypatingą emoci
  nę patirtį kuria Manto Jankavičiaus gyvai atliekamos dainos. Daug kam g
  erai pažįstama daina „Drugeliai laisvi“\, tačiau ne visi…\n\nDaug
- iau: https://kedainiai.lt/renginiai/244/muzikinis-spektaklis-laisvi-drugel
- iai/event-9032
+ iau: https://www.kedainiukulturoscentras.lt/renginiai/muzikinis-spektaklis
+ -laisvi-drugeliai1/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Muzikinis spektaklis „Laisvi drugeliai“
