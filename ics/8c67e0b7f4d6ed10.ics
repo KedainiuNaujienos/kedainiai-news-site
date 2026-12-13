@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8c67e0b7f4d6ed10@renginiaikedainiuose.lt
+DTSTAMP:20261213T101729Z
+DTSTART:20261217T140000Z
+DTEND:20261217T150000Z
+SUMMARY:Trumpųjų filmų programa „Kai stebuklai atgyja“
+LOCATION:Nociūnų skyrius\, Pėdžių g. 19\, Nociūnų k.\, Pelėdnagių 
+ sen.\, Kėdainių r.
+URL:https://www.kedainiukulturoscentras.lt/renginiai/trumpuju-filmu-program
+ a-kai-stebuklai-atgyja/
+DESCRIPTION:Renginys nemokamas.\n\nDaugiau: https://www.kedainiukulturoscen
+ tras.lt/renginiai/trumpuju-filmu-programa-kai-stebuklai-atgyja/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Trumpųjų filmų programa „Kai stebuklai atgyja“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

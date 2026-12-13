@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6455b9ce3d029c4e@renginiaikedainiuose.lt
+DTSTAMP:20261213T101729Z
+DTSTART:20261219T130000Z
+DTEND:20261219T140000Z
+SUMMARY:Protmūšis jaunimui „Protas\, greitis\, kūryba“
+LOCATION:Nociūnų skyrius\, Pėdžių g. 19\, Nociūnų k.\, Pelėdnagių 
+ sen.\, Kėdainių r.
+URL:https://www.kedainiukulturoscentras.lt/renginiai/protmusis-jaunimui-pro
+ tas-greitis-kuryba/
+DESCRIPTION:Renginys nemokamas.\n\nDaugiau: https://www.kedainiukulturoscen
+ tras.lt/renginiai/protmusis-jaunimui-protas-greitis-kuryba/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Protmūšis jaunimui „Protas\, greitis\, kūryba“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
