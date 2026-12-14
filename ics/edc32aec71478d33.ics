@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edc32aec71478d33@renginiaikedainiuose.lt
+DTSTAMP:20261214T221725Z
+DTSTART:20270115T160000Z
+DTEND:20270115T170000Z
+SUMMARY:Atlikėjo Merūno Vitulskio naujo albumo pristatymas
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus 24\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/atlikejo-meruno-vitulskio-naujo-albu
+ mo-pristatymas/event-9517
+DESCRIPTION:Renginio adresas - J. Basanavičiaus 24\, Kėdainiai Renginio o
+ rganizatorius - VŠĮ Muzikos dienos *Bilietai ir daugiau informacijos Vie
+ nas ryškiausių Lietuvos tenorų Merūnas Vitulskis pristato naują album
+ ą ir kviečia į išskirtinius jo pristatymo koncertus Lietuvos miestuose
+ . Naujasis albumas – jautrus ir brandus muzikinis pasakojimas apie meil
+ ę. Apie nuostabų jausmą\, kuris ateina\, keičia žmogų\, saugo netik
+ ėčiausiuose gyvenimo vingiuose ir išlieka amžinai. Kaip naujo albumo k
+ ūrinyje dainuoja Merūnas \, jam galima atiduoti pačią sielą\, o po to
+  – kas bus\, tas bus... Naujos dainos sukurtos taip\, kad…\n\nDaugiau:
+  https://kedainiai.lt/renginiai/244/atlikejo-meruno-vitulskio-naujo-albumo
+ -pristatymas/event-9517
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atlikėjo Merūno Vitulskio naujo albumo pristatymas
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

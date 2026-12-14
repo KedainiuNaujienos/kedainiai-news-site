@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:10149da38f39fc1c@renginiaikedainiuose.lt
+DTSTAMP:20261214T221725Z
+DTSTART:20261215T173000Z
+DTEND:20261215T183000Z
+SUMMARY:KLAJUMAS IR DRAGŪNAITĖ TIKRINASI
+LOCATION:„Grėjaus namas“\, Didžioji g. 36\, Kėdainiai\, Lietuva
+URL:https://kakava.lt/renginys/klajumas-ir-dragunaite-tikrinasi/13625/29572
+DESCRIPTION:Dominykui Klajumui ir Laurai Dragūnaitei reikia jūsų pagalbo
+ s. Kviečiame ateiti pasijuokti. Jau netrukus šalies arenose startuos ant
+ rasis komedijos stačiomis turas SUDEGINTI TILTAI 2: imtynes. Tam\, kad ko
+ lektyvas "įgautų" formą ir suprastų\, kurie "bajeriai" veikia\, kurie 
+ ne - reikia lipti ant scenos ir juos kažkam papasakoti. Kviečiamia į ja
+ ukų vakarą\, kurio metu išgirsite pačią naujausią Dominyko ir Lauros
+  kūrybą. Renginio metu filmuoti GRIEŽTAI draudžiama. Įsigiję bilietu
+ s\, staliuką "Grėjaus namuose" rezervuokite telefonu +37034751500\n\nDau
+ giau: https://kakava.lt/renginys/klajumas-ir-dragunaite-tikrinasi/13625/29
+ 572
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KLAJUMAS IR DRAGŪNAITĖ TIKRINASI
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
