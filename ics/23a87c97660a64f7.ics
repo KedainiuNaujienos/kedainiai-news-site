@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:23a87c97660a64f7@renginiaikedainiuose.lt
+DTSTAMP:20261215T221715Z
+DTSTART:20270116T150000Z
+DTEND:20270116T160000Z
+SUMMARY:Premjera „BERNVAKARIS“ (Domino teatras)
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus g. 24\, Kėdainia
+ i
+URL:https://kedainiai.lt/renginiai/244/premjera-bernvakaris-domino-teatras/
+ event-9368
+DESCRIPTION:Renginio adresas - J. Basanavičiaus g. 24\, Kėdainiai Rengini
+ o organizatorius - UAB "Comedy productions" * Bilietai ir daugiau informac
+ ijos „Bernvakaris“ – pašėlusi situacijų komedija apie vieną vest
+ uvių rytą\, kuris turėjo būti tobulas\, bet prasidėjo virtine nesusip
+ ratimų\, pavojingų sprendimų ir bandymu išsiaiškintis tris dalykus: K
+ as ta moteris lovoje? Ar nuotaka sužinos? Ir svarbiausia – ar šiandien
+  įvyks vestuvės? Svetimos vestuvės visada smagios. Ypač\, kai jos byra
+  ne jūsų.\n\nDaugiau: https://kedainiai.lt/renginiai/244/premjera-bernva
+ karis-domino-teatras/event-9368
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Premjera „BERNVAKARIS“ (Domino teatras)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

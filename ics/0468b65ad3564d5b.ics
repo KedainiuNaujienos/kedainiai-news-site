@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0468b65ad3564d5b@renginiaikedainiuose.lt
+DTSTAMP:20261215T221715Z
+DTSTART:20270116T173000Z
+DTEND:20270116T200000Z
+SUMMARY:Žiemos dangus. Žvaigždžių gimimo stebuklas
+LOCATION:Garsios Tylos observatorija\, Nevėžio g. 13\, Gailiakaimis\, Jos
+ vainių sen.\, Kėdainių r.
+URL:https://www.observatorija.com/copy-of--rudens-dangus-zvaigzdziu-mirties
+ -paslaptys
+DESCRIPTION:Autorinis Simo Šatkausko pažintinis\, poilsiui skirtas vizual
+ inis vakaras apie Visatą. Atvykimas 19.30\, programa 20.00–22.00. Kaina
+  – 20 € dalyviui. Būtina registracija (nuoroda renginio puslapyje). R
+ enginys vyksta ir debesuotą vakarą.\n\nDaugiau: https://www.observatorij
+ a.com/copy-of--rudens-dangus-zvaigzdziu-mirties-paslaptys
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Žiemos dangus. Žvaigždžių gimimo stebuklas
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
