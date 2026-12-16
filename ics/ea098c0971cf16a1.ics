@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ea098c0971cf16a1@renginiaikedainiuose.lt
-DTSTAMP:20261215T221715Z
+DTSTAMP:20261216T101711Z
 DTSTART:20261218T160000Z
-DTEND:20261218T200000Z
+DTEND:20261218T180000Z
 SUMMARY:Lietuvos kultūros sostinės 2026 uždarymo renginys
 LOCATION:Kėdainių arena\, J. Basanavičiaus 1A\, Kėdainiai
 URL:https://kedainiuarena.lt/renginiai/lietuvos-kulturos-sostines-2026-uzda
