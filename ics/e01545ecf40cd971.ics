@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e01545ecf40cd971@renginiaikedainiuose.lt
+DTSTAMP:20261217T221709Z
+DTSTART:20270117T120000Z
+DTEND:20270117T140000Z
+SUMMARY:Kino filmas "BARAKUDA"
+LOCATION:Kėdainių kultūros centras\, Kėdainiai
+URL:https://www.ticketmarket.lt/lt/e/renginys/barakuda-kedainiai-kino-bilie
+ tai-0117
+DESCRIPTION:1978-ųjų Kaunas: amžinas deficitas\, „talkūčkės“\, ne
+ tikras auksas ir cypiančios reketininkų žigulių padangos. Nelaiminga j
+ auna mama Loreta savo\n\nDaugiau: https://www.ticketmarket.lt/lt/e/renginy
+ s/barakuda-kedainiai-kino-bilietai-0117
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kino filmas "BARAKUDA"
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
