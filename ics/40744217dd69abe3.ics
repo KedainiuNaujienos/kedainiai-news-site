@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:40744217dd69abe3@renginiaikedainiuose.lt
+DTSTAMP:20261218T221726Z
+DTSTART:20270113T060000Z
+DTEND:20270113T061000Z
+SUMMARY:Pilietinė iniciatyva „Pergalės šviesa“ Kėdainių rajono šv
+ ietimo ir kultūros įstaigose
+LOCATION:Švietimo ir kultūros įstaigos\, institucijos\, organizacijos
+URL:https://kedainiai.lt/renginiai/244/pilietine-iniciatyva-pergales-sviesa
+ -kedainiu-rajono-svietimo-ir-kulturos-istaigose/event-9811
+DESCRIPTION:Renginio organizatoriai - Kėdainių rajono švietimo ir kultū
+ ros įstaigos\n\nDaugiau: https://kedainiai.lt/renginiai/244/pilietine-ini
+ ciatyva-pergales-sviesa-kedainiu-rajono-svietimo-ir-kulturos-istaigose/eve
+ nt-9811
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pilietinė iniciatyva „Pergalės šviesa“ Kėdainių rajono
+  švietimo ir kultūros įstaigose
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

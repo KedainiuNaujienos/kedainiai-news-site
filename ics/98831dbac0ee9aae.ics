@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:98831dbac0ee9aae@renginiaikedainiuose.lt
+DTSTAMP:20261218T221726Z
+DTSTART:20270112T160000Z
+DTEND:20270112T170000Z
+SUMMARY:Laisvės gynėjų dienos minėjimas „Mes - gyvojo atminimo saugot
+ ojai“
+LOCATION:Truskavos kultūros centras\, Derliaus g. 5-1\, Pavermenio k.\, K
+ ėdainių r.
+URL:https://kedainiai.lt/renginiai/244/laisves-gyneju-dienos-minejimas-mes-
+ gyvojo-atminimo-saugotojai/event-9810
+DESCRIPTION:Renginio adresas - Derliaus g. 5-1\, Pavermenio k.\, Kėdainių
+  r. Renginio organizatorius - Truskavos kultūros centras *Renginys nemoka
+ mas\n\nDaugiau: https://kedainiai.lt/renginiai/244/laisves-gyneju-dienos-m
+ inejimas-mes-gyvojo-atminimo-saugotojai/event-9810
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laisvės gynėjų dienos minėjimas „Mes - gyvojo atminimo sa
+ ugotojai“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

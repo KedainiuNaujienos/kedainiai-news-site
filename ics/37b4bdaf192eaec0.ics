@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37b4bdaf192eaec0@renginiaikedainiuose.lt
+DTSTAMP:20261218T221726Z
+DTSTART:20270106T163000Z
+DTEND:20270106T173000Z
+SUMMARY:Protmūšis „Trijų Karalių šventė“
+LOCATION:Truskavos kultūros centras\, Derliaus g. 5-1\, Pavermenio k.\, K
+ ėdainių r.
+URL:https://kedainiai.lt/renginiai/244/protmusis-triju-karaliu-svente/event
+ -9809
+DESCRIPTION:Renginio adresas - Derliaus g. 5-1\, Pavermenio k.\, Kėdainių
+  r. Renginio organizatorius - Truskavos kultūros centras *Renginys nemoka
+ mas\n\nDaugiau: https://kedainiai.lt/renginiai/244/protmusis-triju-karaliu
+ -svente/event-9809
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Protmūšis „Trijų Karalių šventė“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

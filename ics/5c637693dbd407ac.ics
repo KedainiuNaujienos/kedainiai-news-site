@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5c637693dbd407ac@renginiaikedainiuose.lt
+DTSTAMP:20261218T221726Z
+DTSTART:20270108T090000Z
+DTEND:20270108T150000Z
+SUMMARY:Žieminių pirštinių paroda
+LOCATION:Truskavos kultūros centras\, Derliaus g. 5-1\, Pavermenio k.\, K
+ ėdainių r.
+URL:https://kedainiai.lt/renginiai/244/zieminiu-pirstiniu-paroda/event-9813
+DESCRIPTION:Renginio adresas - Derliaus g. 5-1\, Pavermenio k.\, Kėdainių
+  r. Renginio organizatorius - Truskavos kultūros centras *Renginys nemoka
+ mas\n\nDaugiau: https://kedainiai.lt/renginiai/244/zieminiu-pirstiniu-paro
+ da/event-9813
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Žieminių pirštinių paroda
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
