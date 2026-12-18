@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e6e4408c6497479@renginiaikedainiuose.lt
+DTSTAMP:20261218T101734Z
+DTSTART:20270117T120000Z
+DTEND:20270117T140000Z
+SUMMARY:Kino filmas „Barakuda“
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus g. 24\, Kėdainia
+ i
+URL:https://kedainiai.lt/renginiai/244/kino-filmas-barakuda/event-9798
+DESCRIPTION:Renginio organizatorius - UAB „Kadras 24“ Renginio adresas 
+ - J. Basanavičiaus g. 24\, Kėdainiai *Bilietai parduodami prieš rengin
+ į kultūros centre ir internetu 1978-ųjų Kaunas: amžinas deficitas\, 
+ „talkūčkės“\, netikras auksas ir cypiančios reketininkų žigulių
+  padangos. Nelaiminga jauna mama Loreta savo pilką ir skurdžią buitį i
+ šmaino į šurmuliuojantį Kauno kriminalinio elito olimpą. Jai galiausi
+ ai tapus charizmatiškojo mafijos autoriteto Mongolo žmona\, prabangi mei
+ lė trunka neilgai: per 1993-ųjų Kalėdas vyras dingsta be žinios\, o j
+ os pasaulis subyra į šipulius. Po dviejų dešimtmečių tylos…\n\nDau
+ giau: https://kedainiai.lt/renginiai/244/kino-filmas-barakuda/event-9798
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kino filmas „Barakuda“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

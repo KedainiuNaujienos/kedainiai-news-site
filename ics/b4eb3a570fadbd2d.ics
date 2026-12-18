@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b4eb3a570fadbd2d@renginiaikedainiuose.lt
+DTSTAMP:20261218T101734Z
+DTSTART:20270107T130000Z
+DTEND:20270107T140000Z
+SUMMARY:Aušros Kuusienės fotografijų parodos „Su aušra nukris rasa“
+  atidarymas
+LOCATION:M. Daukšos viešoji biblioteka\, Didžiosios Rinkos a. 5\, Kėdai
+ niai
+URL:https://kedainiai.lt/renginiai/244/ausros-kuusienes-fotografiju-parodos
+ -su-ausra-nukris-rasa-atidarymas/event-9793
+DESCRIPTION:Renginio adresas - Didžiosios Rinkos a. 5\, Kėdainiai Rengini
+ o organizatorius – Kėdainių rajono savivaldybės M. Daukšos viešoji 
+ biblioteka *Renginys nemokamas\n\nDaugiau: https://kedainiai.lt/renginiai/
+ 244/ausros-kuusienes-fotografiju-parodos-su-ausra-nukris-rasa-atidarymas/e
+ vent-9793
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aušros Kuusienės fotografijų parodos „Su aušra nukris ras
+ a“ atidarymas
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

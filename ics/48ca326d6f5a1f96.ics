@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:48ca326d6f5a1f96@renginiaikedainiuose.lt
+DTSTAMP:20261218T101734Z
+DTSTART:20270112T150000Z
+DTEND:20270112T160000Z
+SUMMARY:Jurgitos Navikienės knygos „Menas gyventi gerai. Esamuoju laiku
+ “ pristatymas
+LOCATION:M. Daukšos viešosios bibliotekos vaikų ir jaunimo skyrius\, Did
+ žiosios Rinkos a. 4\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/jurgitos-navikienes-knygos-menas-gyv
+ enti-gerai.-esamuoju-laiku-pristatymas/event-9794
+DESCRIPTION:Renginio adresas - Didžiosios Rinkos a. 4\, Kėdainiai Rengini
+ o organizatorius – Kėdainių rajono savivaldybės M. Daukšos viešoji 
+ biblioteka *Renginys nemokamas\n\nDaugiau: https://kedainiai.lt/renginiai/
+ 244/jurgitos-navikienes-knygos-menas-gyventi-gerai.-esamuoju-laiku-pristat
+ ymas/event-9794
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jurgitos Navikienės knygos „Menas gyventi gerai. Esamuoju la
+ iku“ pristatymas
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
