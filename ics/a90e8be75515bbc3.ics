@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a90e8be75515bbc3@renginiaikedainiuose.lt
+DTSTAMP:20261219T101715Z
+DTSTART:20261226T160000Z
+DTEND:20261226T190000Z
+SUMMARY:Padėkos vakaras „Kalėdų simfonija“
+LOCATION:Labūnavos skyrius\, Barupės g. 6
+URL:https://www.kedainiukulturoscentras.lt/renginiai/padekos-vakaras-kaledu
+ -simfonija/
+DESCRIPTION:Renginys nemokamas.\n\nDaugiau: https://www.kedainiukulturoscen
+ tras.lt/renginiai/padekos-vakaras-kaledu-simfonija/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Padėkos vakaras „Kalėdų simfonija“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

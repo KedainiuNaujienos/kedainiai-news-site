@@ -5,17 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:010eaf28dfcdfb10@renginiaikedainiuose.lt
-DTSTAMP:20261218T221726Z
+DTSTAMP:20261219T101715Z
 DTSTART:20261220T150000Z
-DTEND:20261220T164000Z
+DTEND:20261220T160000Z
 SUMMARY:Spektaklis „Klinika“
 LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus g. 24\, Kėdainia
  i
 URL:https://www.kedainiukulturoscentras.lt/renginiai/spektaklis-klinika/
 DESCRIPTION:Renginio adresas - J. Basanavičiaus g. 24\, Kėdainiai Rengini
- o organizatorius - UAB Comedy Productions Bilietai ir daugiau informacijos
- \n\nDaugiau: https://www.kedainiukulturoscentras.lt/renginiai/spektaklis-k
- linika/
+ o organizatorius - Comedy Productions\, UAB Bilietai ir daugiau informacij
+ os „KLINIKA“ – beprotiška komedija apie tai\, kas nutinka\, kai vie
+ nas žmogus pasako garsiai tai\, ką visi kiti galvoja tyliai. Bus tiesiai
+  šviesiai. Bus nepatogu. Ir bus labai juokinga.\n\nDaugiau: https://www.k
+ edainiukulturoscentras.lt/renginiai/spektaklis-klinika/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Spektaklis „Klinika“
