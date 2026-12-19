@@ -4,19 +4,19 @@ PRODID:-//Renginiai Kedainiu Rajone//LT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:84f3fbfa27a264aa@renginiaikedainiuose.lt
-DTSTAMP:20261219T151506Z
+UID:292bbe49ec686e08@renginiaikedainiuose.lt
+DTSTAMP:20261219T221701Z
 DTSTART:20261227T140000Z
 DTEND:20261227T160000Z
 SUMMARY:Diskoteka „Kalėdos ant ledo“
 LOCATION:Kėdainių ledo arena\, Chemikų g. 30\, Kėdainiai\, Kėdainių r
  .
-URL:https://kedainiai.lt/renginiai/244/diskoteka-kaledos-ant-ledo/event-975
- 6
+URL:https://www.kedainiukulturoscentras.lt/renginiai/diskoteka-kaledos-ant-
+ ledo1/
 DESCRIPTION:Renginio adresas - Chemikų g. 30\, Kėdainiai\, Kėdainių r. 
  Renginio organizatorius - Kėdainių kultūros centras *Nemokamas renginys
- \n\nDaugiau: https://kedainiai.lt/renginiai/244/diskoteka-kaledos-ant-ledo
- /event-9756
+ \n\nDaugiau: https://www.kedainiukulturoscentras.lt/renginiai/diskoteka-ka
+ ledos-ant-ledo1/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Diskoteka „Kalėdos ant ledo“

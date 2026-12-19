@@ -4,16 +4,17 @@ PRODID:-//Renginiai Kedainiu Rajone//LT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:563a74306775caac@renginiaikedainiuose.lt
-DTSTAMP:20261219T151506Z
-DTSTART:20261219T110000Z
-DTEND:20261219T180000Z
+UID:b35b44cf8cd83616@renginiaikedainiuose.lt
+DTSTAMP:20261219T221701Z
+DTSTART:20261226T110000Z
+DTEND:20261226T180000Z
 SUMMARY:Kalėdinis traukinukas
 LOCATION:Didžiosios Rinkos a.\, Didžiosios Rinkos aikštė
-URL:https://www.kedainiukulturoscentras.lt/renginiai/kaledinis-traukinukas/
+URL:https://www.kedainiukulturoscentras.lt/renginiai/kaledinis-traukinukas-
+ copy/
 DESCRIPTION:Renginio adresas - Didžiosios Rinkos aikštė Renginio organiz
  atorius - Kėdainių kultūros centras *Nemokamas renginys\n\nDaugiau: htt
- ps://www.kedainiukulturoscentras.lt/renginiai/kaledinis-traukinukas/
+ ps://www.kedainiukulturoscentras.lt/renginiai/kaledinis-traukinukas-copy/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Kalėdinis traukinukas

@@ -4,21 +4,21 @@ PRODID:-//Renginiai Kedainiu Rajone//LT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fd12714e435b7c03@renginiaikedainiuose.lt
-DTSTAMP:20261219T151506Z
+UID:41f1ddac8a761973@renginiaikedainiuose.lt
+DTSTAMP:20261219T221701Z
 DTSTART:20261227T150000Z
 DTEND:20261227T160000Z
-SUMMARY:Miuziklas PARYŽIAUS KATEDRA (Domino teatras)
+SUMMARY:Miuziklas „Paryžiaus katedra“
 LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus 24\, Kėdainiai
-URL:https://kedainiai.lt/renginiai/244/miuziklas-paryziaus-katedra-domino-t
- eatras/event-9302
+URL:https://www.kedainiukulturoscentras.lt/renginiai/miuziklas-paryziaus-ka
+ tedra/
 DESCRIPTION:Renginio organizatorius - Comedy Productions\, UAB Renginio adr
  esas - J. Basanavičiaus 24\, Kėdainiai * Bilietai ir daugiau informacijo
- s\n\nDaugiau: https://kedainiai.lt/renginiai/244/miuziklas-paryziaus-kated
- ra-domino-teatras/event-9302
+ s\n\nDaugiau: https://www.kedainiukulturoscentras.lt/renginiai/miuziklas-p
+ aryziaus-katedra/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Miuziklas PARYŽIAUS KATEDRA (Domino teatras)
+DESCRIPTION:Miuziklas „Paryžiaus katedra“
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
