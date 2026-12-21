@@ -5,24 +5,23 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1ea82fb7e8501ceb@renginiaikedainiuose.lt
-DTSTAMP:20261221T151505Z
+DTSTAMP:20261221T221725Z
 DTSTART:20270113T153000Z
 DTEND:20270113T163000Z
 SUMMARY:Laisvės gynėjų dienos minėjimas „Atminimo šviesa“
-LOCATION:Josvainių „Atminties“ parkas\, Josvainių „Atminties“ par
- kas\, paminklai partizanams atminti Josvainiuose
+LOCATION:Josvainių „Atminties“ parkas\, Kėdainių g. 27\, Josvainiai\
+ , Kėdainių r.
 URL:https://kedainiai.lt/renginiai/244/laisves-gyneju-dienos-minejimas-atmi
  nimo-sviesa/event-9817
-DESCRIPTION:Renginio adresas - Josvainių „Atminties“ parkas\, paminkla
- i partizanams atminti Josvainiuose Renginio organizatorius - Josvainių ku
- ltūros centras Josvainių kultūros centro organizuojamame Laisvės gynė
- jų dienos minėjime prie atminimo laužo bus minimos 36-osios 1991 m. sau
- sio 13-osios įvykių metinės ir pagerbtas Laisvės gynėjų atminimas. R
- enginio metu skambės Josvainių kultūros centro meno kolektyvų atliekam
- os dainos. Prie paminklų Lietuvos partizanams bus uždegtos atminimo žva
- kės ir padėtos gėlės. *Nemokamas renginys\n\nDaugiau: https://kedainia
- i.lt/renginiai/244/laisves-gyneju-dienos-minejimas-atminimo-sviesa/event-9
- 817
+DESCRIPTION:Renginio adresas - Kėdainių g. 27\, Josvainiai\, Kėdainių r
+ . Renginio organizatorius - Josvainių kultūros centras Josvainių kultū
+ ros centro organizuojamame Laisvės gynėjų dienos minėjime prie atminim
+ o laužo bus minimos 36-osios 1991 m. sausio 13-osios įvykių metinės ir
+  pagerbtas Laisvės gynėjų atminimas. Renginio metu skambės Josvainių 
+ kultūros centro meno kolektyvų atliekamos dainos. Prie paminklų Lietuvo
+ s partizanams bus uždegtos atminimo žvakės ir padėtos gėlės. *Nemoka
+ mas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/244/laisves-gyneju
+ -dienos-minejimas-atminimo-sviesa/event-9817
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Laisvės gynėjų dienos minėjimas „Atminimo šviesa“

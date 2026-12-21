@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c103145652518f9e@renginiaikedainiuose.lt
+DTSTAMP:20261221T221725Z
+DTSTART:20270109T110000Z
+DTEND:20270109T120000Z
+SUMMARY:Lilijos Labeckienės tapybos darbų parodos „Gamtos įkvėpta“ 
+ ir Vacytės Antanavičienės interjerinių lėlių parodos atidarymas
+LOCATION:Daugiakultūris centras\, Paeismilgio g.12B\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/lilijos-labeckienes-tapybos-darbu-pa
+ rodos-gamtos-ikvepta-ir-vacytes-antanavicienes-interjeriniu-leliu-parodos-
+ atidarymas/event-9826
+DESCRIPTION:Renginio adresas - Paeismilgio g.12B\, Kėdainiai Renginio orga
+ nizatorius - Daugiakultūris centras *Nemokamas renginys Daugiau informaci
+ jos\n\nDaugiau: https://kedainiai.lt/renginiai/244/lilijos-labeckienes-tap
+ ybos-darbu-parodos-gamtos-ikvepta-ir-vacytes-antanavicienes-interjeriniu-l
+ eliu-parodos-atidarymas/event-9826
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lilijos Labeckienės tapybos darbų parodos „Gamtos įkvėpta
+ “ ir Vacytės Antanavičienės interjerinių lėlių parodos atidarymas
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

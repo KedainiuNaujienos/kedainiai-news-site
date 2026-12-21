@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5bfc7bbf6df5968a@renginiaikedainiuose.lt
+DTSTAMP:20261221T221725Z
+DTSTART:20270122T160000Z
+DTEND:20270122T170000Z
+SUMMARY:2 dalių komedija TRYS MYLIMOS (rež. K. Kazlauskaitė)
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus 24\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/2-daliu-komedija-trys-mylimos-rez.-k
+ .-kazlauskaite/event-9642
+DESCRIPTION:Renginio adresas - J. Basanavičiaus 24\, Kėdainiai Renginio o
+ rganizatorius - VŠĮ Geros muzikos ekspertai *Bilietai ir daugiau informa
+ cijos Jausmų drama (su žmonėms būdingomis silpnybėmis ir gudrybėmis)
+  apie amžiną poreikį būti mylimam. Aktorė Kristina Kazlauskaitė ir v
+ ėl imasi režisūros – lietuvių literatūros klasikos kūrinio Julijos
+  Beniuševičiūtės-Žymantienės\, geriau žinomos Žemaitės slapyvard
+ žiu\, komedijos „Trys mylimos“. Spektaklio veiksmas vyksta lietuvišk
+ ame kaime. Kaimo bernas Liudvikas savo vilionėmis vienu metu bando paverg
+ ti tris mylimas – vienoje kaimo troboje gyvenančias motiną ir…\n\nDa
+ ugiau: https://kedainiai.lt/renginiai/244/2-daliu-komedija-trys-mylimos-re
+ z.-k.-kazlauskaite/event-9642
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2 dalių komedija TRYS MYLIMOS (rež. K. Kazlauskaitė)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

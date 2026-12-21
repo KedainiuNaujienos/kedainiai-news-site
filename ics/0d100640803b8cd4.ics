@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0d100640803b8cd4@renginiaikedainiuose.lt
+DTSTAMP:20261221T221725Z
+DTSTART:20270122T160000Z
+DTEND:20270122T180000Z
+SUMMARY:Vakaronė „Mėsiedo džiaugsmai ir linksmybės“
+LOCATION:Truskavos kultūros centras\, Derliaus g. 5-1\, Pavermenio k.\, K
+ ėdainių r.
+URL:https://kedainiai.lt/renginiai/244/vakarone-mesiedo-dziaugsmai-ir-links
+ mybes/event-9812
+DESCRIPTION:Renginio adresas - Derliaus g. 5-1\, Pavermenio k.\, Kėdainių
+  r. Renginio organizatorius - Truskavos kultūros centras Partneriai: Trus
+ kavos seniūnija\, Truskavos bendruomenės centras\, Okainių bendruomenė
+ s centras\, Petkūnų bendruomenės centras *Nemokamas renginys\n\nDaugiau
+ : https://kedainiai.lt/renginiai/244/vakarone-mesiedo-dziaugsmai-ir-linksm
+ ybes/event-9812
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vakaronė „Mėsiedo džiaugsmai ir linksmybės“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fbd8bde1a5c924dd@renginiaikedainiuose.lt
+DTSTAMP:20261221T221725Z
+DTSTART:20270107T130000Z
+DTEND:20270107T140000Z
+SUMMARY:Parodos atidarymas „Šiaudų sodas sodelis-4“
+LOCATION:Tradicinių amatų centras Arnetų name\, Radvilų g. 21\, Kėdain
+ iai
+URL:https://kedainiai.lt/renginiai/244/parodos-atidarymas-siaudu-sodas-sode
+ lis-4/event-9829
+DESCRIPTION:Renginio adresas - Radvilų g. 21\, Kėdainiai Renginio organiz
+ atorius - Tradicinių amatų centras Arnetų name *Renginys ir parodos lan
+ kymas nemokamas Daugiau informacijos\n\nDaugiau: https://kedainiai.lt/reng
+ iniai/244/parodos-atidarymas-siaudu-sodas-sodelis-4/event-9829
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parodos atidarymas „Šiaudų sodas sodelis-4“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

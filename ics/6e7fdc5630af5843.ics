@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6e7fdc5630af5843@renginiaikedainiuose.lt
+DTSTAMP:20261221T221725Z
+DTSTART:20270104T150000Z
+DTEND:20270104T160000Z
+SUMMARY:„Šventvakaris“ su Čekiškės liaudiškos muzikos kapela „Du
+ bysa“
+LOCATION:Tradicinių amatų centras Arnetų name\, Radvilų g. 21\, Kėdain
+ iai
+URL:https://kedainiai.lt/renginiai/244/sventvakaris-su-cekiskes-liaudiskos-
+ muzikos-kapela-dubysa/event-9828
+DESCRIPTION:Renginio adresas - Radvilų g. 21\, Kėdainiai Renginio organiz
+ atorius - Tradicinių amatų centras Arnetų name *Renginys nemokamas Daug
+ iau informacijos\n\nDaugiau: https://kedainiai.lt/renginiai/244/sventvakar
+ is-su-cekiskes-liaudiskos-muzikos-kapela-dubysa/event-9828
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:„Šventvakaris“ su Čekiškės liaudiškos muzikos kapela 
+ „Dubysa“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
