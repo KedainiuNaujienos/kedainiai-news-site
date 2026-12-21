@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3c56dcb1db7d56c4@renginiaikedainiuose.lt
+DTSTAMP:20261221T101711Z
+DTSTART:20270111T060000Z
+DTEND:20270111T150000Z
+SUMMARY:Paroda\, skirta 1991 m. sausio įvykiams atminti
+LOCATION:Josvainių gimnazija\, Ariogalos g. 19\, Josvainiai\, Kėdainių r
+ . sav.
+URL:https://kedainiai.lt/renginiai/244/paroda-skirta-1991-m.-sausio-ivykiam
+ s-atminti/event-9815
+DESCRIPTION:Renginio adresas - Ariogalos g. 19\, Josvainiai\, Kėdainių r.
+  sav. Renginio organizatoriai - Josvainių kultūros centras\, Josvainių 
+ Vlado Balsio gimnazija Parodoje bus eksponuojami Lietuvos spaudos leidinia
+ i\, dokumentuojantys 1991 m. įvykius Lietuvoje ir atskleidžiantys to lai
+ kotarpio visuomenines bei politines aktualijas. Paroda siekiama aktualizuo
+ ti istorinę atmintį\, atskleisti žiniasklaidos vaidmenį Lietuvos valst
+ ybingumo įtvirtinimo laikotarpiu\, ugdyti pilietinį sąmoningumą ir puo
+ selėti pagarbą Laisvės gynėjų atminimui.\n\nDaugiau: https://kedainia
+ i.lt/renginiai/244/paroda-skirta-1991-m.-sausio-ivykiams-atminti/event-981
+ 5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Paroda\, skirta 1991 m. sausio įvykiams atminti
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

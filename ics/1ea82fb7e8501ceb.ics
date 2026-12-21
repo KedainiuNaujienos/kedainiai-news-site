@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ea82fb7e8501ceb@renginiaikedainiuose.lt
+DTSTAMP:20261221T101711Z
+DTSTART:20270113T153000Z
+DTEND:20270113T163000Z
+SUMMARY:Laisvės gynėjų dienos minėjimas „Atminimo šviesa“
+LOCATION:Josvainių „Atminties“ parkas\, Josvainių „Atminties“ par
+ kas\, paminklai partizanams atminti Josvainiuose
+URL:https://kedainiai.lt/renginiai/244/laisves-gyneju-dienos-minejimas-atmi
+ nimo-sviesa/event-9817
+DESCRIPTION:Renginio adresas - Josvainių „Atminties“ parkas\, paminkla
+ i partizanams atminti Josvainiuose Renginio organizatorius - Josvainių ku
+ ltūros centras Josvainių kultūros centro organizuojamame Laisvės gynė
+ jų dienos minėjime prie atminimo laužo bus minimos 36-osios 1991 m. sau
+ sio 13-osios įvykių metinės ir pagerbtas Laisvės gynėjų atminimas. R
+ enginio metu skambės Josvainių kultūros centro meno kolektyvų atliekam
+ os dainos. Prie paminklų Lietuvos partizanams bus uždegtos atminimo žva
+ kės ir padėtos gėlės. *Nemokamas renginys\n\nDaugiau: https://kedainia
+ i.lt/renginiai/244/laisves-gyneju-dienos-minejimas-atminimo-sviesa/event-9
+ 817
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laisvės gynėjų dienos minėjimas „Atminimo šviesa“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
