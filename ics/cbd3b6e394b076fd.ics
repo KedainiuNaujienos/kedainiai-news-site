@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cbd3b6e394b076fd@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270113T110000Z
+DTEND:20270113T120000Z
+SUMMARY:Laisvės gynėjų dienos minėjimas Labūnavoje. Vaikų piešinių 
+ paroda „Kas man yra laisvė?“
+LOCATION:Kėdainių kultūros centro Labūnavos skyrius\, Barupės g. 9\, L
+ abūnava\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/laisves-gyneju-dienos-minejimas-labu
+ navoje.-vaiku-piesiniu-paroda-kas-man-yra-laisve/event-9846
+DESCRIPTION:Renginio adresas - Barupės g. 9\, Labūnava\, Kėdainių r. Re
+ nginio organizatorius - Kėdainių kultūros centro Labūnavos skyrius *Ne
+ mokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/244/laisves-gy
+ neju-dienos-minejimas-labunavoje.-vaiku-piesiniu-paroda-kas-man-yra-laisve
+ /event-9846
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laisvės gynėjų dienos minėjimas Labūnavoje. Vaikų piešin
+ ių paroda „Kas man yra laisvė?“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

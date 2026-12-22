@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:65a165145947e02f@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270104T100000Z
+DTEND:20270105T100000Z
+SUMMARY:Deltuvos krašto moterų sambūrio „Ką akys pamatys - tą rankos
+  padarys“ kūrybinių darbų paroda „Pabirusios sagos“
+LOCATION:Krakių kultūros centro Meironiškių skyrius\, Saulėtekio 7\, M
+ eironiškiai\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/deltuvos-krasto-moteru-samburio-ka-a
+ kys-pamatys-ta-rankos-padarys-kurybiniu-darbu-paroda-pabirusios-sagos/even
+ t-9830
+DESCRIPTION:Renginio organizatorius- Krakių kultūros centro Meironiškių
+  skyrius Renginio adresas - Saulėtekio 7\, Meironiškiai\, Kėdainių r. 
+ *Parodos lankymas nemokamas\n\nDaugiau: https://kedainiai.lt/renginiai/244
+ /deltuvos-krasto-moteru-samburio-ka-akys-pamatys-ta-rankos-padarys-kurybin
+ iu-darbu-paroda-pabirusios-sagos/event-9830
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deltuvos krašto moterų sambūrio „Ką akys pamatys - tą ra
+ nkos padarys“ kūrybinių darbų paroda „Pabirusios sagos“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6418306ed2cf1298@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270122T150000Z
+DTEND:20270122T170000Z
+SUMMARY:Bendruomenių protmūšis „Protų kovos: žiemos etapas“
+LOCATION:Gudžiūnų bendruomenės namai\, Tujų g. 54 \, Gudžiūnai\, Kė
+ dainių r.
+URL:https://kedainiai.lt/renginiai/244/bendruomeniu-protmusis-protu-kovos-z
+ iemos-etapas/event-9860
+DESCRIPTION:Renginio adresas - Tujų g. 54 \, Gudžiūnai\, Kėdainių r. R
+ enginio organizatorius - Akademijos kultūros centro Gudžiūnų skyrius *
+ Nemokamas renginys Gudžiūnų seniūnijos bendruomenių komandų protmū
+ šis\n\nDaugiau: https://kedainiai.lt/renginiai/244/bendruomeniu-protmusis
+ -protu-kovos-ziemos-etapas/event-9860
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bendruomenių protmūšis „Protų kovos: žiemos etapas“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

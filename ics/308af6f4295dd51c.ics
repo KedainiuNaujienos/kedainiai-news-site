@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:308af6f4295dd51c@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270123T110000Z
+DTEND:20270123T120000Z
+SUMMARY:Etnokultūrinė šventė „Senolių Pusiaužiemis – žiema\, ver
+ skis!“
+LOCATION:Kėdainių kultūros centro Nociūnų skyrius\, Pėdžių 19\, Noc
+ iūnų k.\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/etnokulturine-svente-senoliu-pusiauz
+ iemis-ziema-verskis/event-9849
+DESCRIPTION:Renginio adresas - Pėdžių 19\, Nociūnų k.\, Kėdainių r. 
+ Renginio organizatorius - Kėdainių kultūros centro Nociūnų skyrius *N
+ emokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/244/etnokultu
+ rine-svente-senoliu-pusiauziemis-ziema-verskis/event-9849
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Etnokultūrinė šventė „Senolių Pusiaužiemis – žiema\,
+  verskis!“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

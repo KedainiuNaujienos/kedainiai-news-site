@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d16652d7bb9246e5@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270111T100000Z
+DTEND:20270112T100000Z
+SUMMARY:Kėdainių dailės mokyklos NVŠ fotografijos ugdymo programos daly
+ vių (vad. Algimantas Barzdžius) paroda „Matymai“
+LOCATION:Krakių kultūros centras\, Laisvės a. 1\, Krakės\, Kėdainių r
+ .
+URL:https://kedainiai.lt/renginiai/244/kedainiu-dailes-mokyklos-nvs-fotogra
+ fijos-ugdymo-programos-dalyviu-vad.-algimantas-barzdzius-paroda-matymai/ev
+ ent-9831
+DESCRIPTION:Renginio organizatorius - Krakių kultūros centras Renginio ad
+ resas - Laisvės a. 1\, Krakės\, Kėdainių r. *Parodos lankymas nemokama
+ s\n\nDaugiau: https://kedainiai.lt/renginiai/244/kedainiu-dailes-mokyklos-
+ nvs-fotografijos-ugdymo-programos-dalyviu-vad.-algimantas-barzdzius-paroda
+ -matymai/event-9831
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kėdainių dailės mokyklos NVŠ fotografijos ugdymo programos 
+ dalyvių (vad. Algimantas Barzdžius) paroda „Matymai“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

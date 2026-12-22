@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4c012a36542cb854@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270113T150000Z
+DTEND:20270113T160000Z
+SUMMARY:Atminimo laužas Lietuvos laisvės gynėjams Meironiškiuose
+LOCATION:Krakių kultūros centro Meironiškių skyrius\, Saulėtekio 7\, M
+ eironiškiai\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/atminimo-lauzas-lietuvos-laisves-gyn
+ ejams-meironiskiuose/event-9832
+DESCRIPTION:Renginio adresas - Saulėtekio 7\, Meironiškiai\, Kėdainių r
+ . Renginio organizatoriai- Krakių kultūros centro Meironiškių skyrius 
+ ir Kėdainių rajono savivaldybės Mikalojaus Daukšos viešosios bibliote
+ kos Meironiškių struktūrinis padalinys *Renginys nemokamas\n\nDaugiau: 
+ https://kedainiai.lt/renginiai/244/atminimo-lauzas-lietuvos-laisves-gyneja
+ ms-meironiskiuose/event-9832
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atminimo laužas Lietuvos laisvės gynėjams Meironiškiuose
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

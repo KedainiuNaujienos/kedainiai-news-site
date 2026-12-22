@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:46aba0f10cc88ce3@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270113T160000Z
+DTEND:20270113T170000Z
+SUMMARY:Atminimo laužas Lietuvos laisvės gynėjams Krakėse
+LOCATION:Krakių kultūros centras\, Laisvės a. 1\, Krakės\, Kėdainių r
+ .
+URL:https://kedainiai.lt/renginiai/244/atminimo-lauzas-lietuvos-laisves-gyn
+ ejams-krakese/event-9833
+DESCRIPTION:Renginio organizatorius - Krakių kultūros centras Renginio ad
+ resas - Laisvės a. 1\, Krakės\, Kėdainių r. *Renginys nemokamas\n\nDau
+ giau: https://kedainiai.lt/renginiai/244/atminimo-lauzas-lietuvos-laisves-
+ gynejams-krakese/event-9833
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atminimo laužas Lietuvos laisvės gynėjams Krakėse
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

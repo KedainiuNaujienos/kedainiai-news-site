@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:305e8f532300bdcb@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270122T160000Z
+DTEND:20270122T190000Z
+SUMMARY:Stalo žaidimų vakaras jaunimui
+LOCATION:Kėdainių kultūros centro Labūnavos skyrius\, Barupės g. 9\, L
+ abūnava\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/stalo-zaidimu-vakaras-jaunimui/event
+ -9847
+DESCRIPTION:Renginio adresas - Barupės g. 9\, Labūnava\, Kėdainių r. Re
+ nginio organizatorius - Kėdainių kultūros centro Labūnavos skyrius *Ne
+ mokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/244/stalo-zaid
+ imu-vakaras-jaunimui/event-9847
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Stalo žaidimų vakaras jaunimui
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

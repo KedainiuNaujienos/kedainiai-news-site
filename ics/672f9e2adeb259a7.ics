@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:672f9e2adeb259a7@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270122T170000Z
+DTEND:20270122T190000Z
+SUMMARY:Gyvos muzikos vakaras
+LOCATION:Viešbutis-restoranas „Senoji Smilga“\, Senoji g. 16\, Kėdain
+ iai
+URL:https://www.kaveikti.lt/renginys/gyvos-muzikos-vakaras
+DESCRIPTION:Daugiau: https://www.kaveikti.lt/renginys/gyvos-muzikos-vakaras
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gyvos muzikos vakaras
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

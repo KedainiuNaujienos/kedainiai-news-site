@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bbcff3e8364505d1@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270113T100000Z
+DTEND:20270113T103000Z
+SUMMARY:Laisvės gynėjų diena „Atmintis gyva“ / Prie atminimo lentos 
+ V. Koncevičiui Pelėdnagiuose
+LOCATION:Prie atminimo lentos V. Koncevičiui\, V. Koncevičiaus g. 16\, Pe
+ lėdnagiai\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/laisves-gyneju-diena-atmintis-gyva-p
+ rie-atminimo-lentos-v.-konceviciui-pelednagiuose/event-9850
+DESCRIPTION:Renginio adresas - V. Koncevičiaus g. 16\, Pelėdnagiai\, Kėd
+ ainių r. Renginio organizatorius - Kėdainių kultūros centro Pelėdnagi
+ ų skyrius *Nemokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/
+ 244/laisves-gyneju-diena-atmintis-gyva-prie-atminimo-lentos-v.-konceviciui
+ -pelednagiuose/event-9850
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laisvės gynėjų diena „Atmintis gyva“ / Prie atminimo len
+ tos V. Koncevičiui Pelėdnagiuose
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3fa00e7d89eeb8b7@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270112T160000Z
+DTEND:20270112T170000Z
+SUMMARY:Patriotinių dainų vakaras prie laužo „Dainos iš laisvės nakt
+ ies“. Dalyvauja Kalnaberžės skyriaus folkloro ansambliai „Radasta“
+  ir „Kalnaberžiai“
+LOCATION:Prie Sirutiškio bendruomenės centro\, Žemaičių g. 1D\, Siruti
+ škio k.\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/patriotiniu-dainu-vakaras-prie-lauzo
+ -dainos-is-laisves-nakties.-dalyvauja-kalnaberzes-skyriaus-folkloro-ansamb
+ liai-radasta-ir-kalnaberziai/event-9844
+DESCRIPTION:Renginio adresas - Žemaičių g. 1D\, Sirutiškio k.\, Kėdain
+ ių r. Renginio organizatorius - Kėdainių kultūros centro Kalnaberžės
+  skyrius *Nemokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/24
+ 4/patriotiniu-dainu-vakaras-prie-lauzo-dainos-is-laisves-nakties.-dalyvauj
+ a-kalnaberzes-skyriaus-folkloro-ansambliai-radasta-ir-kalnaberziai/event-9
+ 844
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Patriotinių dainų vakaras prie laužo „Dainos iš laisvės 
+ nakties“. Dalyvauja Kalnaberžės skyriaus folkloro ansambliai „Radast
+ a“ ir „Kalnaberžiai“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

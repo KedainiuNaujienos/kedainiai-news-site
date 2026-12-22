@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8e81beca0979d309@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270121T100000Z
+DTEND:20270122T100000Z
+SUMMARY:Tautodailininkės Irenos Gailienės tapybos darbų paroda
+LOCATION:Pajieslio daugiafunkcis centras\, Ateities g. 2\, Pajieslys\, Kėd
+ ainių r.
+URL:https://kedainiai.lt/renginiai/244/tautodailininkes-irenos-gailienes-ta
+ pybos-darbu-paroda/event-9835
+DESCRIPTION:Renginio organizatorius - Krakių kultūros centras Renginio ad
+ resas - Ateities g. 2\, Pajieslys\, Kėdainių r. *Parodos lankymas nemoka
+ mas\n\nDaugiau: https://kedainiai.lt/renginiai/244/tautodailininkes-irenos
+ -gailienes-tapybos-darbu-paroda/event-9835
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tautodailininkės Irenos Gailienės tapybos darbų paroda
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4dfd51d637d8abd9@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270113T130000Z
+DTEND:20270113T140000Z
+SUMMARY:Laisvės gynėjų dienos minėjimas „Laisvės šviesa“ Nociūnu
+ ose
+LOCATION:Kėdainių kultūros centro Nociūnų skyrius\, Pėdžių 19\, Noc
+ iūnų k.\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/laisves-gyneju-dienos-minejimas-lais
+ ves-sviesa-nociunuose/event-9848
+DESCRIPTION:Renginio adresas - Pėdžių 19\, Nociūnų k.\, Kėdainių r. 
+ Renginio organizatorius - Kėdainių kultūros centro Nociūnų skyrius *N
+ emokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/244/laisves-g
+ yneju-dienos-minejimas-laisves-sviesa-nociunuose/event-9848
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laisvės gynėjų dienos minėjimas „Laisvės šviesa“ Noci
+ ūnuose
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

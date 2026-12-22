@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38298b630894f351@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270113T153000Z
+DTEND:20270113T161500Z
+SUMMARY:Laisvės gynėjų diena. Šv. Mišios už žuvusius ir gyvus Laisv
+ ės gynėjus ir jų šeimas Šv. Jurgio bažnyčioje
+LOCATION:Šv. Jurgio bažnyčia\, Kėdainiai\, Šėtos g. 10\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/laisves-gyneju-diena.-sv.-misios-uz-
+ zuvusius-ir-gyvus-laisves-gynejus-ir-ju-seimas-sv.-jurgio-baznycioje/event
+ -9839
+DESCRIPTION:Renginio adresas - Šėtos g. 10\, Kėdainiai Renginio organiza
+ torius - Kėdainių kultūros centras\n\nDaugiau: https://kedainiai.lt/ren
+ giniai/244/laisves-gyneju-diena.-sv.-misios-uz-zuvusius-ir-gyvus-laisves-g
+ ynejus-ir-ju-seimas-sv.-jurgio-baznycioje/event-9839
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laisvės gynėjų diena. Šv. Mišios už žuvusius ir gyvus La
+ isvės gynėjus ir jų šeimas Šv. Jurgio bažnyčioje
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

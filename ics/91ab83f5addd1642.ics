@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:91ab83f5addd1642@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270115T160000Z
+DTEND:20270115T180000Z
+SUMMARY:Padėkos vakaras folkloro ansamblio ŽALASYS dalyviams „Kai šird
+ ys dainuoja kartu“
+LOCATION:Kėdainių kultūros centro Tiskūnų skyrius\, Tiskūnų g. 7\, T
+ iskūnai\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/padekos-vakaras-folkloro-ansamblio-z
+ alasys-dalyviams-kai-sirdys-dainuoja-kartu/event-9853
+DESCRIPTION:Renginio adresas - Tiskūnų g. 7\, Tiskūnai\, Kėdainių r. R
+ enginio organizatorius - Kėdainių kultūros centro Tiskūnų skyrius *Ne
+ mokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/244/padekos-va
+ karas-folkloro-ansamblio-zalasys-dalyviams-kai-sirdys-dainuoja-kartu/event
+ -9853
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Padėkos vakaras folkloro ansamblio ŽALASYS dalyviams „Kai 
+ širdys dainuoja kartu“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

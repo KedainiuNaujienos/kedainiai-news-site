@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62925474ebd1693b@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270122T170000Z
+DTEND:20270122T200000Z
+SUMMARY:Koncertas-diskoteka „Muzika. Ritmas. Šokis“ su grupe „Žvaig
+ ždžių spindesys“
+LOCATION:Kėdainių kultūros centro Surviliškio skyrius\, Kėdainių g. 6
+ \, Surviliškio k.\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/koncertas-diskoteka-muzika.-ritmas.-
+ sokis-su-grupe-zvaigzdziu-spindesys/event-9852
+DESCRIPTION:Renginio adresas - Kėdainių g. 6\, Surviliškio k.\, Kėdaini
+ ų r. Renginio organizatorius - Kėdainių kultūros centro Surviliškio s
+ kyrius *Nemokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/244/
+ koncertas-diskoteka-muzika.-ritmas.-sokis-su-grupe-zvaigzdziu-spindesys/ev
+ ent-9852
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Koncertas-diskoteka „Muzika. Ritmas. Šokis“ su grupe „Ž
+ vaigždžių spindesys“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

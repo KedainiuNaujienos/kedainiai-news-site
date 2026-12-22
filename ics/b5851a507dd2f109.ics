@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b5851a507dd2f109@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270113T153000Z
+DTEND:20270114T153000Z
+SUMMARY:Laisvės gynėjų diena „Atmintis gyva“ / Pelėdnagiai
+LOCATION:Prie Pelėdnagių seniūnijos\, V. Koncevičiaus g. 3\, Pelėdnagi
+ ai\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/laisves-gyneju-diena-atmintis-gyva-p
+ elednagiai/event-9851
+DESCRIPTION:Renginio adresas - V. Koncevičiaus g. 3\, Pelėdnagiai\, Kėda
+ inių r. Renginio organizatorius - Kėdainių kultūros centro Pelėdnagi
+ ų skyrius *Nemokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/
+ 244/laisves-gyneju-diena-atmintis-gyva-pelednagiai/event-9851
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Laisvės gynėjų diena „Atmintis gyva“ / Pelėdnagiai
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

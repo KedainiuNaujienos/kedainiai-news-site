@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:65a9c92ece5a6ab0@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270123T160000Z
+DTEND:20270123T170000Z
+SUMMARY:Standup show „MANTAS STONKUS - TŪKSTANTMEČIO VAIKAS“
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus 24\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/standup-show-mantas-stonkus-tukstant
+ mecio-vaikas/event-9504
+DESCRIPTION:Renginio adresas - J. Basanavičiaus 24\, Kėdainiai Renginio o
+ rganizatorius - UAB „Promostar“ *Bilietai ir daugiau informacijos TŪK
+ STANTMEČIO VAIKAS paskutinį kartą atidaro savo legendinį kioską. Šal
+ ia jo MANTAS STONKUS paskutinį kartą pristatys savo solinį stand-up sho
+ w. Galima sakyti išleistuvės arba dar tiksliau: PASKUTINIS SKAMBUTIS! Po
+  atsisveikinimo turo TŪKSTANTMEČIO VAIKAS nuguls Lietuvos stand-up istor
+ ijos archyvuose. Garbingiausioje vietoje. TŪKSTANTMEČIO VAIKAS – gyva 
+ lietuviško stand-up legenda. Istorijoje jis dar ilgai bus įrašytas kaip
+  POPULIARIAUSIAS solinis stand-up show…\n\nDaugiau: https://kedainiai.lt
+ /renginiai/244/standup-show-mantas-stonkus-tukstantmecio-vaikas/event-9504
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Standup show „MANTAS STONKUS - TŪKSTANTMEČIO VAIKAS“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

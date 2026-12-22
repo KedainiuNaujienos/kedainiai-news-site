@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:03efa9909fd4270e@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270114T150000Z
+DTEND:20270114T163000Z
+SUMMARY:Kėdainių rajono savivaldybės sportininkų pagerbimo šventė. At
+ likėjos Augustės Nombeko koncertinė programa
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus g. 24\, Kėdainia
+ i
+URL:https://kedainiai.lt/renginiai/244/kedainiu-rajono-savivaldybes-sportin
+ inku-pagerbimo-svente.-atlikejos-augustes-nombeko-koncertine-programa/even
+ t-9841
+DESCRIPTION:Renginio adresas - J. Basanavičiaus g. 24\, Kėdainiai Rengini
+ o organizatorius - Kėdainių rajono savivaldybė *Nemokamas renginys\n\nD
+ augiau: https://kedainiai.lt/renginiai/244/kedainiu-rajono-savivaldybes-sp
+ ortininku-pagerbimo-svente.-atlikejos-augustes-nombeko-koncertine-programa
+ /event-9841
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kėdainių rajono savivaldybės sportininkų pagerbimo šventė
+ . Atlikėjos Augustės Nombeko koncertinė programa
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

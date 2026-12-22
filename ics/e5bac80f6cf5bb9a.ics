@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5bac80f6cf5bb9a@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270123T090000Z
+DTEND:20270123T100000Z
+SUMMARY:Etnokultūrinė popietė vaikams „Pusiaužiemis“
+LOCATION:Krakių kultūros centro Meironiškių skyrius\, Saulėtekio 7\, M
+ eironiškiai\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/etnokulturine-popiete-vaikams-pusiau
+ ziemis/event-9836
+DESCRIPTION:Renginio adresas - Saulėtekio 7\, Meironiškiai\, Kėdainių r
+ . Renginio organizatoriai- Krakių kultūros centro Meironiškių skyrius 
+ ir Kėdainių rajono savivaldybės Mikalojaus Daukšos viešosios bibliote
+ kos Meironiškių struktūrinis padalinys *Renginys nemokamas\n\nDaugiau: 
+ https://kedainiai.lt/renginiai/244/etnokulturine-popiete-vaikams-pusiauzie
+ mis/event-9836
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Etnokultūrinė popietė vaikams „Pusiaužiemis“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

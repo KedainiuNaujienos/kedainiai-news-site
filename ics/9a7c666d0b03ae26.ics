@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9a7c666d0b03ae26@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270113T163000Z
+DTEND:20270113T170000Z
+SUMMARY:Simbolinė šviesos ir pagarbos ceremonija Kauno g. kapinėse
+LOCATION:Kauno g. kapinės\, Kėdainiai\, Kauno g.\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/simboline-sviesos-ir-pagarbos-ceremo
+ nija-kauno-g.-kapinese/event-9840
+DESCRIPTION:Renginio adresas - Kauno g.\, Kėdainiai Renginio organizatoriu
+ s - Kėdainių kultūros centras\n\nDaugiau: https://kedainiai.lt/renginia
+ i/244/simboline-sviesos-ir-pagarbos-ceremonija-kauno-g.-kapinese/event-984
+ 0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Simbolinė šviesos ir pagarbos ceremonija Kauno g. kapinėse
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

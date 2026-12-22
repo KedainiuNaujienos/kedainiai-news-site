@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8c6ee7d8c0aa7006@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270112T153000Z
+DTEND:20270112T163000Z
+SUMMARY:Teatralizuotas koncertas „Laisvės garsai ir vardai“. Dalyvauja
+  Kauno valstybinis choras (meno vadovas ir vyr. dirigentas Robertas Šerve
+ nikas) ir Kėdainių kultūros centro „Senamiesčio teatro“ aktoriai
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus g. 24\, Kėdainia
+ i
+URL:https://kedainiai.lt/renginiai/244/teatralizuotas-koncertas-laisves-gar
+ sai-ir-vardai.-dalyvauja-kauno-valstybinis-choras-meno-vadovas-ir-vyr.-dir
+ igentas-robertas-servenikas-ir-kedainiu-kulturos-centro-senamiescio-teatro
+ -aktoriai/event-9838
+DESCRIPTION:Renginio adresas - J. Basanavičiaus g. 24\, Kėdainiai Rengini
+ o organizatorius - Kėdainių kultūros centras *Nemokamas renginys\n\nDau
+ giau: https://kedainiai.lt/renginiai/244/teatralizuotas-koncertas-laisves-
+ garsai-ir-vardai.-dalyvauja-kauno-valstybinis-choras-meno-vadovas-ir-vyr.-
+ dirigentas-robertas-servenikas-ir-kedainiu-kulturos-centro-senamiescio-tea
+ tro-aktoriai/event-9838
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Teatralizuotas koncertas „Laisvės garsai ir vardai“. Dalyv
+ auja Kauno valstybinis choras (meno vadovas ir vyr. dirigentas Robertas Š
+ ervenikas) ir Kėdainių kultūros centro „Senamiesčio teatro“ aktori
+ ai
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

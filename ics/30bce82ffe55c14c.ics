@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:30bce82ffe55c14c@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270119T160000Z
+DTEND:20270119T170000Z
+SUMMARY:Kėdainių kultūros centro „Senamiesčio teatro“ spektaklis 
+ „Ambicija“
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus g. 24\, Kėdainia
+ i
+URL:https://kedainiai.lt/renginiai/244/kedainiu-kulturos-centro-senamiescio
+ -teatro-spektaklis-ambicija/event-9842
+DESCRIPTION:Renginio adresas - J. Basanavičiaus g. 24\, Kėdainiai Rengini
+ o organizatorius - Kėdainių kultūros centras *Nemokamas renginys\n\nDau
+ giau: https://kedainiai.lt/renginiai/244/kedainiu-kulturos-centro-senamies
+ cio-teatro-spektaklis-ambicija/event-9842
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kėdainių kultūros centro „Senamiesčio teatro“ spektakli
+ s „Ambicija“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

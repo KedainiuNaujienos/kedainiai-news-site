@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:db12ffcc824156ff@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270108T160000Z
+DTEND:20270109T160000Z
+SUMMARY:Žaidimų vakaras „BINGO - nesidžiauk gavęs\, neverk praradęs!
+ “
+LOCATION:Lančiūnavos bendruomenės centras\, Aukštuvių g. 4\, Lančiūn
+ avos k.\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/zaidimu-vakaras-bingo-nesidziauk-gav
+ es-neverk-prarades/event-9855
+DESCRIPTION:Renginio adresas - Aukštuvių g. 4\, Lančiūnavos k.\, Kėdai
+ nių r. Renginio organizatorius - Kėdainių kultūros centro Vilainių sk
+ yrius *Nemokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/244/z
+ aidimu-vakaras-bingo-nesidziauk-gaves-neverk-prarades/event-9855
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Žaidimų vakaras „BINGO - nesidžiauk gavęs\, neverk prarad
+ ęs!“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

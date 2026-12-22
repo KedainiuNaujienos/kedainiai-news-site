@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:560268be7b52977e@renginiaikedainiuose.lt
+DTSTAMP:20261222T221839Z
+DTSTART:20270113T080000Z
+DTEND:20270113T083000Z
+SUMMARY:Minėjimas\, skirtas laisvės gynėjų dienai „Pergalės šviesa
+ “ Dotnuvoje
+LOCATION:Dotnuvos pagrindinė mokykla\, Vilties g. 19\, Dotnuva\, Kėdaini
+ ų r.
+URL:https://kedainiai.lt/renginiai/244/minejimas-skirtas-laisves-gyneju-die
+ nai-pergales-sviesa-dotnuvoje/event-9859
+DESCRIPTION:Renginio adresas - Vilties g. 19\, Dotnuva\, Kėdainių r. Reng
+ inio organizatorius - Akademijos kultūros centro Dotnuvos skyrius *Nemoka
+ mas renginys Dalyvauja Dotnuvos skyriaus vaikų teatro grupės skaitovai\n
+ \nDaugiau: https://kedainiai.lt/renginiai/244/minejimas-skirtas-laisves-gy
+ neju-dienai-pergales-sviesa-dotnuvoje/event-9859
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Minėjimas\, skirtas laisvės gynėjų dienai „Pergalės švi
+ esa“ Dotnuvoje
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
