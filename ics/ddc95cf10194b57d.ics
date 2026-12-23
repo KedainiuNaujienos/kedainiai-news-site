@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ddc95cf10194b57d@renginiaikedainiuose.lt
+DTSTAMP:20261223T221819Z
+DTSTART:20270109T120000Z
+DTEND:20270109T140000Z
+SUMMARY:Urbo NKL rungtynės Kėdainių „Kėdainiai BC“ – Jurbarko „
+ Jurbarkas-Karys-Manvesta“
+LOCATION:Kėdainių arena\, J. Basanavičiaus g. 1A\, Kėdainiai
+URL:https://kedainiuarena.lt/renginiai/urbo-nkl-rungtynes-kedainiu-kedainia
+ i-bc-jurbarko-jurbarkas-karys-manvesta/?occurrence=2027-01-09
+DESCRIPTION:Naują įvaizdį kurianti komanda rungtyniaus Kėdainių arenoj
+ e. Atvykite palaikyti\, būkite aktyvus sirgalius – vienas iš SAVŲ. Bi
+ lietus platina: ticketmarket.ltVisi Kėdainių rajono mokiniai\, pateikę 
+ moksleivio pažymėjimą\, senjorai ir vaikai iki 7 metų įleidžiami nem
+ okamai.Bilietus varžybų vietoje galima įsigyti atsiskaitant tik banko k
+ ortele.\n\nDaugiau: https://kedainiuarena.lt/renginiai/urbo-nkl-rungtynes-
+ kedainiu-kedainiai-bc-jurbarko-jurbarkas-karys-manvesta/?occurrence=2027-0
+ 1-09
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Urbo NKL rungtynės Kėdainių „Kėdainiai BC“ – Jurbarko
+  „Jurbarkas-Karys-Manvesta“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

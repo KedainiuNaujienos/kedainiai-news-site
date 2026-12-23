@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b410022edc082aa@renginiaikedainiuose.lt
+DTSTAMP:20261223T221819Z
+DTSTART:20270124T090000Z
+DTEND:20270124T100000Z
+SUMMARY:Kino filmas vaikams „Krištolo planeta“
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus g. 24\, Kėdainia
+ i
+URL:https://kedainiai.lt/renginiai/244/kino-filmas-vaikams-kristolo-planeta
+ /event-9801
+DESCRIPTION:Renginio organizatorius - UAB „Kadras 24“ Renginio adresas 
+ - J. Basanavičiaus g. 24\, Kėdainiai *Bilietai parduodami prieš rengin
+ į kultūros centre ir internetu Tolimame pasaulyje\, kur knibžda keisči
+ ausios būtybės\, net ir paprastas pasivaikščiojimas gali virsti pašė
+ lusiu nuotykiu! Krištolo planeta - tai magiškas\, dar visai neseniai žm
+ onių atrastas pasaulis\, kuriame spindi krištolo slėniai ir slypi neįt
+ ikėtinos paslaptys. Čia smalsi vienuolikmetė Rėja ir jos naujasis drau
+ gas Endis netikėtai randa pasiklydusį mažylį vardu Burgis – be galo 
+ mielą\, į mažą dinozauriuką panašų padarėlį. Jis priklauso…\n\n
+ Daugiau: https://kedainiai.lt/renginiai/244/kino-filmas-vaikams-kristolo-p
+ laneta/event-9801
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kino filmas vaikams „Krištolo planeta“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

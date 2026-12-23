@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60357e412f00c0a2@renginiaikedainiuose.lt
+DTSTAMP:20261223T221819Z
+DTSTART:20270117T080000Z
+DTEND:20270117T170000Z
+SUMMARY:Kėdainių krašto atvirasis šokių čempionatas 2027
+LOCATION:Kėdainių arena
+URL:https://kedainiuarena.lt/renginiai/kedainiu-krasto-atvirasis-sokiu-cemp
+ ionatas-2027/?occurrence=2027-01-17
+DESCRIPTION:Kviečiame Jus ir Jūsų komandas dalyvauti „Kėdainiai Open 
+ Championship 2027“\, kuris vyks 2027m. sausio 17d. Kėdainiuose. Šiais 
+ metais čempionate bus organizuojamos net 12 skirtingų stilių kategorijo
+ s\, taip pat pradedančiųjų ir pažengusiųjų pajėgumo kategorijos. - 
+ STREET DANCE SHOW- STREET DANCE- SHOW DANCE- POP DANCE- HIGH HEELS- BALLRO
+ OM- LATIN DANCE- CARRIBIAN DANCE- CONTEMPORARY- FREE DANCE- FOLK DANCE-\n\
+ nDaugiau: https://kedainiuarena.lt/renginiai/kedainiu-krasto-atvirasis-sok
+ iu-cempionatas-2027/?occurrence=2027-01-17
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kėdainių krašto atvirasis šokių čempionatas 2027
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

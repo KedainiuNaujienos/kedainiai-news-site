@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1cd74e947f91aa42@renginiaikedainiuose.lt
+DTSTAMP:20261223T221819Z
+DTSTART:20270122T173000Z
+DTEND:20270122T193000Z
+SUMMARY:Futsal A lygos rungtynės „Kėdainiai Futsal“ – „Vilnius fu
+ tsal“
+LOCATION:Kėdainių arena\, J. Basanavičiaus g. 1A\, Kėdainiai
+URL:https://kedainiuarena.lt/renginiai/futsal-a-lygos-rungtynes-kedainiai-f
+ utsal-vilnius-futsal/?occurrence=2027-01-22
+DESCRIPTION:Renginys nemokamas. Atvykite palaikyti savo miesto salės futbo
+ lo komandą.\n\nDaugiau: https://kedainiuarena.lt/renginiai/futsal-a-lygos
+ -rungtynes-kedainiai-futsal-vilnius-futsal/?occurrence=2027-01-22
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Futsal A lygos rungtynės „Kėdainiai Futsal“ – „Vilniu
+ s futsal“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2695a126ea02056e@renginiaikedainiuose.lt
+DTSTAMP:20261223T221819Z
+DTSTART:20270124T120000Z
+DTEND:20270124T140000Z
+SUMMARY:Kino filmas „Tėvas“
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus g. 24\, Kėdainia
+ i
+URL:https://kedainiai.lt/renginiai/244/kino-filmas-tevas/event-9800
+DESCRIPTION:Renginio organizatorius - UAB „Kadras 24“ Renginio adresas 
+ - J. Basanavičiaus g. 24\, Kėdainiai *Bilietai parduodami prieš rengin
+ į kultūros centre ir internetu Kas nutinka\, kai su žmona išsiskyręs 
+ kaunietis Darius pasilieka su paaugliu sūnumi\, kurio brokolio šukuosena
+  aiškiai diktuoja – jį pasiglemžė Vilnius? Rodos\, viskas ir turėt
+ ų likti tarp tėvo ir sūnaus\, bet čia gi\, įsikiša Benas Lastauskas.
+  Jis ima\, užrašo viską\, kam kiti uždaro duris\, ir atiduoda kinui. S
+ toržievis\, daiktus tikraisiais vardais vadinantis kaunietis tėvas\, isp
+ aną įsimylėjusi\, šeimą palikusi vilnietė motina ir lėtapėdis…\n
+ \nDaugiau: https://kedainiai.lt/renginiai/244/kino-filmas-tevas/event-9800
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kino filmas „Tėvas“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
