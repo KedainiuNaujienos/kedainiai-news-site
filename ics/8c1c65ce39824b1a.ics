@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8c1c65ce39824b1a@renginiaikedainiuose.lt
+DTSTAMP:20261223T101811Z
+DTSTART:20270110T080000Z
+DTEND:20270110T130000Z
+SUMMARY:Lietuvos ūkininkų 3x3 krepšinio turnyras
+LOCATION:Kėdainių arena\, J. Basanavičiaus g. 1A\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/lietuvos-ukininku-3x3-krepsinio-turn
+ yras/event-9870
+DESCRIPTION:Renginio adresas – J. Basanavičiaus g. 1A\, Kėdainiai Rengi
+ nio organizatorius – VšĮ „Veržlusis Nevėžis“ Kėdainių rajono 
+ ūkininkų sąjunga ir Kėdainių krepšinio komanda „Nevėžis-Paskolų
+  klubas“ organizuoja 11-ąjį Lietuvos ūkininkų 3x3 krepšinio turnyr
+ ą\n\nDaugiau: https://kedainiai.lt/renginiai/244/lietuvos-ukininku-3x3-kr
+ epsinio-turnyras/event-9870
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lietuvos ūkininkų 3x3 krepšinio turnyras
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:357749d68d943b86@renginiaikedainiuose.lt
+DTSTAMP:20261223T101811Z
+DTSTART:20270116T080000Z
+DTEND:20270116T160000Z
+SUMMARY:Kėdainių krašto atvirasis šokių čempionatas 2027
+LOCATION:Kėdainių arena\, J. Basanavičiaus g. 1A\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/kedainiu-krasto-atvirasis-sokiu-cemp
+ ionatas-2027/event-9874
+DESCRIPTION:Renginio adresas – J. Basanavičiaus g. 1A\, Kėdainiai Rengi
+ nio organizatorius – Kėdainių sportinių šokių klubas „Vilnis“ K
+ viečiame Jus ir Jūsų komandas dalyvauti „Kėdainiai Open Championship
+  2027“\, kuris vyks 2027m. sausio 17 d. Kėdainiuose. Šiais metais čem
+ pionate bus organizuojamos net 12 skirtingų stilių kategorijos\, taip pa
+ t pradedančiųjų ir pažengusiųjų pajėgumo kategorijos. Vyks sportini
+ ų šokių reitingo varžybos („R1“ rangas) ir „Šokiai visiems“ p
+ rograma. Daugiau informacijos Šokių klubas „Vilnis“ facebook puslapy
+ je.\n\nDaugiau: https://kedainiai.lt/renginiai/244/kedainiu-krasto-atviras
+ is-sokiu-cempionatas-2027/event-9874
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kėdainių krašto atvirasis šokių čempionatas 2027
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

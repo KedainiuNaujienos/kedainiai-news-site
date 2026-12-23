@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca39c5756cfaaaa2@renginiaikedainiuose.lt
+DTSTAMP:20261223T101811Z
+DTSTART:20270103T100000Z
+DTEND:20270103T120000Z
+SUMMARY:Naujametinis bėgimas „Kėdainiai 2027“
+LOCATION:Kėdainių miesto centrinis stadionas\, J. Basanavičiaus g. 1\, K
+ ėdainiai
+URL:https://kedainiai.lt/renginiai/244/naujametinis-begimas-kedainiai-2027/
+ event-9867
+DESCRIPTION:Renginio adresas – J. Basanavičiaus g. 1\, Kėdainiai Rengin
+ io organizatorius – Kėdainių sporto centras Tradicinis Naujametinis b
+ ėgimas „Kėdainiai 2027“ yra Lietuvos bėgimo taurės I etapas. Dalyv
+ ių lauks 4 km ir 8\,5 km distancijos\, o mažųjų bėgikų – 400 m vai
+ kų bėgimas. Tai puiki proga naujuosius metus pradėti aktyviai\, pasimė
+ gauti sportiška bendryste ir išbandyti savo jėgas\, o po finišo visų 
+ dalyvių lauks arbata ir bandelės!\n\nDaugiau: https://kedainiai.lt/rengi
+ niai/244/naujametinis-begimas-kedainiai-2027/event-9867
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Naujametinis bėgimas „Kėdainiai 2027“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

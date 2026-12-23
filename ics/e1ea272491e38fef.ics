@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e1ea272491e38fef@renginiaikedainiuose.lt
+DTSTAMP:20261223T101811Z
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+SUMMARY:Lietuvos moterų krepšinio lygos rungtynės Kėdainių „Kėdaini
+ ų sporto centras“ – Šiaulių „KA Saulė-ŠSG“
+LOCATION:Kėdainių sporto centras\, Parko g. 4\, Vilainių sen.\, Kėdaini
+ ų r.
+URL:https://kedainiai.lt/renginiai/244/lietuvos-moteru-krepsinio-lygos-rung
+ tynes-kedainiu-kedainiu-sporto-centras-siauliu-ka-saule-ssg/event-9871
+DESCRIPTION:Renginio adresas – Parko g. 4\, Vilainių sen.\, Kėdainių r
+ . Renginio organizatorius – Kėdainių sporto centras *Renginys nemokama
+ s. Kviečiame palaikyti mūsų miesto moterų lygos komandą.\n\nDaugiau: 
+ https://kedainiai.lt/renginiai/244/lietuvos-moteru-krepsinio-lygos-rungtyn
+ es-kedainiu-kedainiu-sporto-centras-siauliu-ka-saule-ssg/event-9871
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lietuvos moterų krepšinio lygos rungtynės Kėdainių „Kėd
+ ainių sporto centras“ – Šiaulių „KA Saulė-ŠSG“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

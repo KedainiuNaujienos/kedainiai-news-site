@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:15a58701cb6b1523@renginiaikedainiuose.lt
+DTSTAMP:20261223T101811Z
+DTSTART:20270115T170000Z
+DTEND:20270115T190000Z
+SUMMARY:LKL rungtynės Kėdainių „Nevėžis-Paskolų klubas“ – Taura
+ gės „Tauragė“
+LOCATION:Kėdainių arena\, J. Basanavičiaus g. 1A\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/lkl-rungtynes-kedainiu-nevezis-pasko
+ lu-klubas-taurages-taurage/event-9872
+DESCRIPTION:Renginio adresas – J. Basanavičiaus g. 1A\, Kėdainiai Rengi
+ nio organizatorius – VšĮ „Veržlusis Nevėžis“ *Bilietus platina 
+ kakava.lt. Visi Kėdainių rajono mokiniai\, pateikę moksleivio pažymėj
+ imą\, ir vaikai iki 7 metų (imtinai\, neužimant papildomos sėdimos vie
+ tos) įleidžiami nemokamai.\n\nDaugiau: https://kedainiai.lt/renginiai/24
+ 4/lkl-rungtynes-kedainiu-nevezis-paskolu-klubas-taurages-taurage/event-987
+ 2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LKL rungtynės Kėdainių „Nevėžis-Paskolų klubas“ – T
+ auragės „Tauragė“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e90080b5d0e483e8@renginiaikedainiuose.lt
+DTSTAMP:20261223T101811Z
+DTSTART:20270121T170000Z
+DTEND:20270121T190000Z
+SUMMARY:Urbo NKL rungtynės Kėdainių „Kėdainiai BC“ – Kauno r. „
+ Omega-Tauras-LSU“.
+LOCATION:Kėdainių sporto centras\, Parko g. 4\, Vilainių sen.\, Kėdaini
+ ų r.
+URL:https://kedainiai.lt/renginiai/244/urbo-nkl-rungtynes-kedainiu-kedainia
+ i-bc-kauno-r.-omega-tauras-lsu./event-9876
+DESCRIPTION:Renginio adresas – Parko g. 4\, Vilainių sen.\, Kėdainių r
+ . Renginio organizatorius – VšĮ „Kėdainių krepšinis“ *Bilietai 
+ ir daugiau informacijos Visi Kėdainių rajono mokiniai\, pateikę mokslei
+ vio pažymėjimą\, senjorai ir vaikai iki 7 metų įleidžiami nemokamai.
+  Bilietus varžybų vietoje galima įsigyti atsiskaitant tik banko kortele
+ .\n\nDaugiau: https://kedainiai.lt/renginiai/244/urbo-nkl-rungtynes-kedain
+ iu-kedainiai-bc-kauno-r.-omega-tauras-lsu./event-9876
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Urbo NKL rungtynės Kėdainių „Kėdainiai BC“ – Kauno r.
+  „Omega-Tauras-LSU“.
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

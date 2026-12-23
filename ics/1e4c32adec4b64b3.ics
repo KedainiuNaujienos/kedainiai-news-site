@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1e4c32adec4b64b3@renginiaikedainiuose.lt
+DTSTAMP:20261223T101811Z
+DTSTART:20270117T110000Z
+DTEND:20270117T130000Z
+SUMMARY:Nostra.lt RKL rungtynės Kėdainių „Kėdainių sporto centras“
+  – Vytauto Didžiojo universiteto sporto studijos
+LOCATION:Kėdainių sporto centras\, Parko g. 4\, Vilainių sen.\, Kėdaini
+ ų r.
+URL:https://kedainiai.lt/renginiai/244/nostra.lt-rkl-rungtynes-kedainiu-ked
+ ainiu-sporto-centras-vytauto-didziojo-universiteto-sporto-studijos/event-9
+ 875
+DESCRIPTION:Renginio adresas – Parko g. 4\, Vilainių sen.\, Kėdainių r
+ . Renginio organizatorius – Kėdainių sporto centras Kviečiame sirgali
+ us atvykti į rungtynes ir palaikyti Kėdainių komandą. *Įėjimas nemok
+ amas\n\nDaugiau: https://kedainiai.lt/renginiai/244/nostra.lt-rkl-rungtyne
+ s-kedainiu-kedainiu-sporto-centras-vytauto-didziojo-universiteto-sporto-st
+ udijos/event-9875
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nostra.lt RKL rungtynės Kėdainių „Kėdainių sporto centra
+ s“ – Vytauto Didžiojo universiteto sporto studijos
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
