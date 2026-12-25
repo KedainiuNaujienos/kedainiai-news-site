@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eca5294f1b2647bc@renginiaikedainiuose.lt
+DTSTAMP:20261225T221805Z
+DTSTART:20270126T160000Z
+DTEND:20270126T180000Z
+SUMMARY:Kūrybinis-edukacinis užsiėmimas „Skrebinimas“
+LOCATION:Josvainių kultūros centras\, Karių a. 3\, Josvainiai\, Kėdaini
+ ų r.
+URL:https://kedainiai.lt/renginiai/244/kurybinis-edukacinis-uzsiemimas-skre
+ binimas/event-9821
+DESCRIPTION:Renginio adresas - Karių a. 3\, Josvainiai\, Kėdainių r. Ren
+ ginio organizatorius - Josvainių kultūros centras *Renginys nemokamas U
+ žsiėmimų metu dalyviai susipažins su skrebinimo technika\, kurs ir dek
+ oruos originalius atvirukus bei vokelius. Tai puiki galimybė ugdyti kūry
+ biškumą\, tobulinti praktinius įgūdžius ir prasmingai leisti vakarus 
+ bendraminčių draugijoje. Daugiau informacijos telefonu +370 618 65404.\n
+ \nDaugiau: https://kedainiai.lt/renginiai/244/kurybinis-edukacinis-uzsiemi
+ mas-skrebinimas/event-9821
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kūrybinis-edukacinis užsiėmimas „Skrebinimas“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
