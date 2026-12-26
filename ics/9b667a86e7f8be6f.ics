@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9b667a86e7f8be6f@renginiaikedainiuose.lt
+DTSTAMP:20261226T221804Z
+DTSTART:20270127T160000Z
+DTEND:20270127T173000Z
+SUMMARY:Pasaulinė holokausto aukų atminimo diena. Kauno valstybinio lėli
+ ų teatro spektaklis „Dievų miškas“
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus g. 24\, Kėdainia
+ i
+URL:https://kedainiai.lt/renginiai/244/pasauline-holokausto-auku-atminimo-d
+ iena.-kauno-valstybinio-leliu-teatro-spektaklis-dievu-miskas/event-9843
+DESCRIPTION:Renginio adresas - J. Basanavičiaus g. 24\, Kėdainiai Rengini
+ o organizatorius - Kėdainių kultūros centras *Nemokamas renginys\, bet 
+ būtini kvietimai *Kvietimus pasiimti Kėdainių kultūros centre ir inter
+ netu ticketmarket.lt\n\nDaugiau: https://kedainiai.lt/renginiai/244/pasaul
+ ine-holokausto-auku-atminimo-diena.-kauno-valstybinio-leliu-teatro-spektak
+ lis-dievu-miskas/event-9843
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pasaulinė holokausto aukų atminimo diena. Kauno valstybinio l
+ ėlių teatro spektaklis „Dievų miškas“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

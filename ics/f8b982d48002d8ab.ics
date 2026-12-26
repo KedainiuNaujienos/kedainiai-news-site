@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f8b982d48002d8ab@renginiaikedainiuose.lt
+DTSTAMP:20261226T221804Z
+DTSTART:20270127T070000Z
+DTEND:20270127T150000Z
+SUMMARY:Tarptautinei Holokausto aukų atminimo dienai skirta iniciatyva „
+ Mes prisimename“
+LOCATION:Josvainių miestelis\, Karių a. 3\, Josvainiai\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/tarptautinei-holokausto-auku-atminim
+ o-dienai-skirta-iniciatyva-mes-prisimename/event-9822
+DESCRIPTION:Renginio adresas - Karių a. 3\, Josvainiai\, Kėdainių r. Ren
+ ginio organizatorius - Josvainių kultūros centras *Renginys nemokamas Mi
+ nint Tarptautinę Holokausto aukų atminimo dieną\, prie buvusios Josvain
+ ių sinagogos atminimo ženklo bus padėta lentelė su užrašu „Mes pri
+ simename“ (#WeRemember). Iniciatyva siekiama pagerbti Holokausto aukų a
+ tminimą\, puoselėti istorinę atmintį ir prisiminti Josvainių žydų b
+ endruomenės istoriją.\n\nDaugiau: https://kedainiai.lt/renginiai/244/tar
+ ptautinei-holokausto-auku-atminimo-dienai-skirta-iniciatyva-mes-prisimenam
+ e/event-9822
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tarptautinei Holokausto aukų atminimo dienai skirta iniciatyva
+  „Mes prisimename“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

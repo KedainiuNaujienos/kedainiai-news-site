@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b01ca3e7cf190682@renginiaikedainiuose.lt
+DTSTAMP:20261226T221804Z
+DTSTART:20270127T100000Z
+DTEND:20270127T110000Z
+SUMMARY:Susitikimas su vaikų rašytoja Igne Zarambaite
+LOCATION:Kėdainių kultūros centro Pelėdnagių skyrius\, V. Koncevičiau
+ s g. 3\, Pelėdnagiai
+URL:https://kedainiai.lt/renginiai/244/susitikimas-su-vaiku-rasytoja-igne-z
+ arambaite/event-9797
+DESCRIPTION:Renginio adresas - V. Koncevičiaus g. 3\, Pelėdnagiai Rengini
+ o organizatorius – Pelėdnagių struktūrinis teritorinis padalinys ir K
+ ėdainių kultūros centro Pelėdnagių skyrius *Renginys nemokamas\n\nDau
+ giau: https://kedainiai.lt/renginiai/244/susitikimas-su-vaiku-rasytoja-ign
+ e-zarambaite/event-9797
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Susitikimas su vaikų rašytoja Igne Zarambaite
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

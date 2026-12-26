@@ -4,15 +4,15 @@ PRODID:-//Renginiai Kedainiu Rajone//LT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:1634a8afc5c2fad1@renginiaikedainiuose.lt
-DTSTAMP:20261226T151505Z
+UID:e9500377cb011383@renginiaikedainiuose.lt
+DTSTAMP:20261226T221804Z
 DTSTART:20270117T090000Z
 DTEND:20270117T100000Z
-SUMMARY:Kino filmas vaikams „Piktieji paukščiai 3“
+SUMMARY:Kino filmas „Piktieji paukščiai 3“
 LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus g. 24\, Kėdainia
  i
-URL:https://kedainiai.lt/renginiai/244/kino-filmas-vaikams-piktieji-pauksci
- ai-3/event-9799
+URL:https://www.kedainiukulturoscentras.lt/renginiai/kino-filmas-piktieji-p
+ auksciai-3/
 DESCRIPTION:Renginio organizatorius - UAB „Kadras 24“ Renginio adresas 
  - J. Basanavičiaus g. 24\, Kėdainiai *Bilietai parduodami prieš rengin
  į kultūros centre ir internetu Trečiojoje animacinio hito „Piktieji p
@@ -22,11 +22,11 @@ DESCRIPTION:Renginio organizatorius - UAB „Kadras 24“ Renginio adresas
  – išgyventi tėvystę ir kartu išgelbėti pasaulį! Redo ir jo bičiul
  ių laukia nauji iššūkiai\, netikėti nuotykiai ir dar daugiau pašėlu
  sio humoro. Filmas įgarsintas lietuviškai Režisierius: John Rice Scenar
- ijus…\n\nDaugiau: https://kedainiai.lt/renginiai/244/kino-filmas-vaikams
- -piktieji-pauksciai-3/event-9799
+ ijus…\n\nDaugiau: https://www.kedainiukulturoscentras.lt/renginiai/kino-
+ filmas-piktieji-pauksciai-3/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kino filmas vaikams „Piktieji paukščiai 3“
+DESCRIPTION:Kino filmas „Piktieji paukščiai 3“
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT

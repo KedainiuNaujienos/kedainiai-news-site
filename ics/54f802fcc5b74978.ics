@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:54f802fcc5b74978@renginiaikedainiuose.lt
+DTSTAMP:20261226T221804Z
+DTSTART:20270127T130000Z
+DTEND:20270127T133000Z
+SUMMARY:Pilietinė akcija „Mes prisimename“\, skirta Tarptautinei holok
+ austo dienai
+LOCATION:Senosios Rinkos aikštėje prie sinagogų komplekso\, Paeismilgio 
+ g.12B\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/pilietine-akcija-mes-prisimename-ski
+ rta-tarptautinei-holokausto-dienai/event-9827
+DESCRIPTION:Renginio adresas - Paeismilgio g.12B\, Kėdainiai Renginio orga
+ nizatorius - Daugiakultūris centras *Nemokamas renginys Daugiau informaci
+ jos\n\nDaugiau: https://kedainiai.lt/renginiai/244/pilietine-akcija-mes-pr
+ isimename-skirta-tarptautinei-holokausto-dienai/event-9827
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pilietinė akcija „Mes prisimename“\, skirta Tarptautinei h
+ olokausto dienai
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
