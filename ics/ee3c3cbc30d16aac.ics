@@ -4,14 +4,14 @@ PRODID:-//Renginiai Kedainiu Rajone//LT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:edc32aec71478d33@renginiaikedainiuose.lt
-DTSTAMP:20261225T221805Z
+UID:ee3c3cbc30d16aac@renginiaikedainiuose.lt
+DTSTAMP:20261226T101812Z
 DTSTART:20270115T160000Z
 DTEND:20270115T170000Z
-SUMMARY:Atlikėjo Merūno Vitulskio naujo albumo pristatymas
+SUMMARY:MERŪNAS. Naujo albumo pristatymas
 LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus 24\, Kėdainiai
-URL:https://kedainiai.lt/renginiai/244/atlikejo-meruno-vitulskio-naujo-albu
- mo-pristatymas/event-9517
+URL:https://www.kedainiukulturoscentras.lt/renginiai/merunas-naujo-albumo-p
+ ristatymas/
 DESCRIPTION:Renginio adresas - J. Basanavičiaus 24\, Kėdainiai Renginio o
  rganizatorius - VŠĮ Muzikos dienos *Bilietai ir daugiau informacijos Vie
  nas ryškiausių Lietuvos tenorų Merūnas Vitulskis pristato naują album
@@ -21,11 +21,11 @@ DESCRIPTION:Renginio adresas - J. Basanavičiaus 24\, Kėdainiai Renginio o
  ėčiausiuose gyvenimo vingiuose ir išlieka amžinai. Kaip naujo albumo k
  ūrinyje dainuoja Merūnas \, jam galima atiduoti pačią sielą\, o po to
   – kas bus\, tas bus... Naujos dainos sukurtos taip\, kad…\n\nDaugiau:
-  https://kedainiai.lt/renginiai/244/atlikejo-meruno-vitulskio-naujo-albumo
- -pristatymas/event-9517
+  https://www.kedainiukulturoscentras.lt/renginiai/merunas-naujo-albumo-pri
+ statymas/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Atlikėjo Merūno Vitulskio naujo albumo pristatymas
+DESCRIPTION:MERŪNAS. Naujo albumo pristatymas
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
