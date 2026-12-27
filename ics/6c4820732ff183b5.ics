@@ -4,14 +4,14 @@ PRODID:-//Renginiai Kedainiu Rajone//LT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:5bfc7bbf6df5968a@renginiaikedainiuose.lt
-DTSTAMP:20261227T151506Z
+UID:6c4820732ff183b5@renginiaikedainiuose.lt
+DTSTAMP:20261227T221800Z
 DTSTART:20270122T160000Z
 DTEND:20270122T170000Z
 SUMMARY:2 dalių komedija TRYS MYLIMOS (rež. K. Kazlauskaitė)
 LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus 24\, Kėdainiai
-URL:https://kedainiai.lt/renginiai/244/2-daliu-komedija-trys-mylimos-rez.-k
- .-kazlauskaite/event-9642
+URL:https://www.kedainiukulturoscentras.lt/renginiai/n2-daliu-komedija-trys
+ -mylimos-rez-k-kazlauskaite/
 DESCRIPTION:Renginio adresas - J. Basanavičiaus 24\, Kėdainiai Renginio o
  rganizatorius - VŠĮ Geros muzikos ekspertai *Bilietai ir daugiau informa
  cijos Jausmų drama (su žmonėms būdingomis silpnybėmis ir gudrybėmis)
@@ -21,8 +21,8 @@ DESCRIPTION:Renginio adresas - J. Basanavičiaus 24\, Kėdainiai Renginio o
  žiu\, komedijos „Trys mylimos“. Spektaklio veiksmas vyksta lietuvišk
  ame kaime. Kaimo bernas Liudvikas savo vilionėmis vienu metu bando paverg
  ti tris mylimas – vienoje kaimo troboje gyvenančias motiną ir…\n\nDa
- ugiau: https://kedainiai.lt/renginiai/244/2-daliu-komedija-trys-mylimos-re
- z.-k.-kazlauskaite/event-9642
+ ugiau: https://www.kedainiukulturoscentras.lt/renginiai/n2-daliu-komedija-
+ trys-mylimos-rez-k-kazlauskaite/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:2 dalių komedija TRYS MYLIMOS (rež. K. Kazlauskaitė)
