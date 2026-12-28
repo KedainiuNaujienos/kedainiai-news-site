@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dfb971bbc6927199@renginiaikedainiuose.lt
+DTSTAMP:20261228T221836Z
+DTSTART:20270129T080000Z
+DTEND:20270129T140000Z
+SUMMARY:Lietuvos U18 Dziudo čempionatas
+LOCATION:Kėdainių arena
+URL:https://kedainiuarena.lt/renginiai/lietuvos-u18-dziudo-cempionatas/?occ
+ urrence=2027-01-29
+DESCRIPTION:Renginys žiūrovams nemokamas\n\nDaugiau: https://kedainiuaren
+ a.lt/renginiai/lietuvos-u18-dziudo-cempionatas/?occurrence=2027-01-29
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lietuvos U18 Dziudo čempionatas
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

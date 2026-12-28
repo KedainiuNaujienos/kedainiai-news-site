@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fdd6c95b6c510542@renginiaikedainiuose.lt
+DTSTAMP:20261228T221836Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:LAISVĖS GYNĖJŲ DIENAI – 36
+LOCATION:- 2027 sausio 13 d. 18:00 Kėdainių kultūros centras NEMOKAMAS
+URL:https://www.kedainiukulturoscentras.lt/renginiai/laisves-gyneju-dienai-
+ 36/
+DESCRIPTION:Daugiau: https://www.kedainiukulturoscentras.lt/renginiai/laisv
+ es-gyneju-dienai-36/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LAISVĖS GYNĖJŲ DIENAI – 36
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

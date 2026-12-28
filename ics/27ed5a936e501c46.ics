@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:27ed5a936e501c46@renginiaikedainiuose.lt
+DTSTAMP:20261228T221836Z
+DTSTART:20270113T160000Z
+DTEND:20270113T161500Z
+SUMMARY:LAISVĖS GYNĖJŲ DIENAI – 36
+LOCATION:Šv. Jurgio bažnyčia\, Kauno g. kapinės\, Šėtos g. 10\, Kėda
+ iniai
+URL:https://www.kedainiukulturoscentras.lt/renginiai/laisves-gyneju-dienai-
+ 36-copy/
+DESCRIPTION:Renginio adresas - Šėtos g. 10\, Kėdainiai Renginio organiza
+ torius - Kėdainių kultūros centras\n\nDaugiau: https://www.kedainiukult
+ uroscentras.lt/renginiai/laisves-gyneju-dienai-36-copy/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LAISVĖS GYNĖJŲ DIENAI – 36
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

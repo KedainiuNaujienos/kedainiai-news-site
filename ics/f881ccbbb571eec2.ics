@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f881ccbbb571eec2@renginiaikedainiuose.lt
+DTSTAMP:20261228T221836Z
+DTSTART:20270129T160000Z
+DTEND:20270129T170000Z
+SUMMARY:Romos Mačiulytės koncertas „Gražiausios dainos“
+LOCATION:Kėdainių kultūros centro Vilainių skyrius\, Parko g. 6\, Vilai
+ niai\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/romos-maciulytes-koncertas-graziausi
+ os-dainos/event-9854
+DESCRIPTION:Renginio adresas - Parko g. 6\, Vilainiai\, Kėdainių r. Rengi
+ nio organizatorius - Roma Mačiulytė *Bilieto kaina – 15 Eur. *Bilietai
+  parduodami pirmadienį–penktadienį 10–16 val. ir 1 val. prieš rengi
+ nį\, info tel. +370 686 69804 *Koncerto dieną bilietai brangs. Jūsų la
+ ukia nuotaikingas\, šiltas ir gerų emocijų kupinas koncertas su legendi
+ ne dainininke\, žavingąja ROMA MAČIULYTE! Jau daugelį metų scenoje sp
+ indinti atlikėja nepaliauja žavėti savo charizma\, nuoširdumu ir melod
+ ingomis dainomis. Gerbėjų širdyse jau seniai gyvena ir puikiai pažįst
+ ami Romos šlageriai: „Truputį laimės“\, „Būna dienų lyg…\n\nD
+ augiau: https://kedainiai.lt/renginiai/244/romos-maciulytes-koncertas-graz
+ iausios-dainos/event-9854
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Romos Mačiulytės koncertas „Gražiausios dainos“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

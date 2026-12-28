@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edadfd6de9793676@renginiaikedainiuose.lt
+DTSTAMP:20261228T221836Z
+DTSTART:20270129T060000Z
+DTEND:20270129T130000Z
+SUMMARY:Lietuvos U18 Dziudo čempionatas
+LOCATION:Kėdainių arena\, J. Basanavičiaus g. 1A\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/lietuvos-u18-dziudo-cempionatas/even
+ t-9880
+DESCRIPTION:Renginio adresas – J. Basanavičiaus g. 1A\, Kėdainiai Rengi
+ nio organizatorius – Lietuvos dziudo federacija *Renginys žiūrovams ne
+ mokamas\n\nDaugiau: https://kedainiai.lt/renginiai/244/lietuvos-u18-dziudo
+ -cempionatas/event-9880
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lietuvos U18 Dziudo čempionatas
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

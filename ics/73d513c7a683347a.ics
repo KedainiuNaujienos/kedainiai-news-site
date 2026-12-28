@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:73d513c7a683347a@renginiaikedainiuose.lt
+DTSTAMP:20261228T221836Z
+DTSTART:20270129T160000Z
+DTEND:20270129T170000Z
+SUMMARY:Virgilijaus Butkevičiaus romantiškas autorinių dainų koncertas
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus 24\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/virgilijaus-butkeviciaus-romantiskas
+ -autoriniu-dainu-koncertas/event-9643
+DESCRIPTION:Renginio adresas - J. Basanavičiaus 24\, Kėdainiai Renginio o
+ rganizatorius - Virgilijus Butkevičius *Bilietai ir daugiau informacijos 
+ Virgilijus Butkevičius\, dainų autorius ir atlikėjas. Grojęs V.Kernagi
+ o "Kabarete tarp girnų"\, "Alibi" su Džordana Butkute\, "Rondo". Taip pa
+ t su atlikėjais Ovidijumi Vyšniausku ir Inga Valinskiene. Šiuo metu atl
+ ikėjas pristato savo autorinių\, romantiškų dainų koncertinę program
+ ą „Atverkime meilei duris“. Koncerte skambės jau gerai žinomos dain
+ os ("Tu mano žmona"\, Aš nežinau"\, "Atverkime meilei duris" ...)\, tai
+ p pat visa puokštė visiškai naujų\, dar mažai girdėtų…\n\nDaugiau
+ : https://kedainiai.lt/renginiai/244/virgilijaus-butkeviciaus-romantiskas-
+ autoriniu-dainu-koncertas/event-9643
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Virgilijaus Butkevičiaus romantiškas autorinių dainų koncer
+ tas
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
