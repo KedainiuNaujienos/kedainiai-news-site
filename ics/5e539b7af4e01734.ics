@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5e539b7af4e01734@renginiaikedainiuose.lt
+DTSTAMP:20261229T101823Z
+DTSTART:20270115T173000Z
+DTEND:20270115T193000Z
+SUMMARY:Koncertas-diskoteka „Muzika. Ritmas. Šokis“
+LOCATION:Surviliškio skyrius
+URL:https://www.kedainiukulturoscentras.lt/renginiai/koncertas-diskoteka-mu
+ zika-ritmas-sokis/
+DESCRIPTION:Daugiau: https://www.kedainiukulturoscentras.lt/renginiai/konce
+ rtas-diskoteka-muzika-ritmas-sokis/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Koncertas-diskoteka „Muzika. Ritmas. Šokis“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
