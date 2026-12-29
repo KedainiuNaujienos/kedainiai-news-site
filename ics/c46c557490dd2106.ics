@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c46c557490dd2106@renginiaikedainiuose.lt
+DTSTAMP:20261229T221832Z
+DTSTART:20270130T143000Z
+DTEND:20270130T160000Z
+SUMMARY:LKL rungtynės: Kėdainių „Nevėžis“ – Jonavos „Jonava Hi
+ pocredit“
+LOCATION:Kėdainių arena\, J. Basanavičiaus g. 1A\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/lkl-rungtynes-kedainiu-nevezis-jonav
+ os-jonava-hipocredit/event-9863
+DESCRIPTION:Renginio adresas - J. Basanavičiaus g. 1A\, Kėdainiai Rengini
+ o organizatorius - VšĮ Veržlusis Nevėžis *Bilietai ir daugiau informa
+ cijos\n\nDaugiau: https://kedainiai.lt/renginiai/244/lkl-rungtynes-kedaini
+ u-nevezis-jonavos-jonava-hipocredit/event-9863
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:LKL rungtynės: Kėdainių „Nevėžis“ – Jonavos „Jonav
+ a Hipocredit“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

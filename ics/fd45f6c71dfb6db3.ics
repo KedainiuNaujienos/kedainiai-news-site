@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd45f6c71dfb6db3@renginiaikedainiuose.lt
+DTSTAMP:20261229T221832Z
+DTSTART:20270130T150000Z
+DTEND:20270130T160000Z
+SUMMARY:Spektaklis „Tobuli melagiai“ (Domino teatras)
+LOCATION:Kėdainių kultūros centras\, J. Basanavičiaus 24\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/spektaklis-tobuli-melagiai-domino-te
+ atras/event-9662
+DESCRIPTION:Renginio adresas - J. Basanavičiaus 24\, Kėdainiai Renginio o
+ rganizatorius - UAB Comedy Productions *Bilietai ir daugiau informacijos N
+ uotykių komedija \,\,Tobuli melagiai“\, sukurta pagal visame pasaulyje 
+ garsų italų režisieriaus Paolo Genovese filmą „Tobuli melagiai“ (a
+ ngl. „Perfect Strangers“). Šios komedijos sėkmę neabejotinai lemia 
+ puikiai atskleista amžina kaip gyvenimas tema – ar artimi žmonės gali
+  gyventi be paslapčių? Draugų kompanija prie bendro vakarienės stalo n
+ usprendžia pažaisti rizikingą žaidimą. Jie sudeda visus mobiliuosius 
+ telefonus ant stalo ir sutaria suskambus telefonui…\n\nDaugiau: https://
+ kedainiai.lt/renginiai/244/spektaklis-tobuli-melagiai-domino-teatras/event
+ -9662
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Spektaklis „Tobuli melagiai“ (Domino teatras)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

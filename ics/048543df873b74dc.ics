@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:048543df873b74dc@renginiaikedainiuose.lt
+DTSTAMP:20261229T221832Z
+DTSTART:20270130T140000Z
+DTEND:20270130T160000Z
+SUMMARY:Urbo NKL rungtynės Kėdainių „Kėdainiai BC“ – Vilkaviškio
+  „Perlas Go“
+LOCATION:Kėdainių sporto centras\, Parko g. 4\, Vilainių sen.\, Kėdaini
+ ų r.
+URL:https://kedainiai.lt/renginiai/244/urbo-nkl-rungtynes-kedainiu-kedainia
+ i-bc-vilkaviskio-perlas-go/event-9881
+DESCRIPTION:Renginio organizatorius – VšĮ „Kėdainių krepšinis“ R
+ enginio adresas – Parko g. 4\, Vilainių sen.\, Kėdainių r. *Bilietai 
+ ir daugiau informacijos Visi Kėdainių rajono mokiniai\, pateikę mokslei
+ vio pažymėjimą\, senjorai ir vaikai iki 7 metų įleidžiami nemokamai.
+  Bilietus varžybų vietoje galima įsigyti atsiskaitant tik banko kortele
+ .\n\nDaugiau: https://kedainiai.lt/renginiai/244/urbo-nkl-rungtynes-kedain
+ iu-kedainiai-bc-vilkaviskio-perlas-go/event-9881
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Urbo NKL rungtynės Kėdainių „Kėdainiai BC“ – Vilkavi
+ škio „Perlas Go“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
