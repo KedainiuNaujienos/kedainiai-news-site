@@ -5,15 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5e539b7af4e01734@renginiaikedainiuose.lt
-DTSTAMP:20261229T221832Z
+DTSTAMP:20261230T101814Z
 DTSTART:20270115T173000Z
-DTEND:20270115T193000Z
+DTEND:20270115T200000Z
 SUMMARY:Koncertas-diskoteka „Muzika. Ritmas. Šokis“
-LOCATION:Surviliškio skyrius
+LOCATION:Surviliškio skyrius\, Kėdainių g. 6\, Surviliškio k.\, Kėdain
+ ių r.
 URL:https://www.kedainiukulturoscentras.lt/renginiai/koncertas-diskoteka-mu
  zika-ritmas-sokis/
-DESCRIPTION:Daugiau: https://www.kedainiukulturoscentras.lt/renginiai/konce
- rtas-diskoteka-muzika-ritmas-sokis/
+DESCRIPTION:Renginio adresas - Kėdainių g. 6\, Surviliškio k.\, Kėdaini
+ ų r. Renginio organizatorius - Kėdainių kultūros centro Surviliškio s
+ kyrius *Bilieto kaina 10 Eur\, vaikams iki 11 m. - 5 Eur *Koncerto dieną 
+ bilietai brangs *Bilietus įsigyti galima Kėdainių kultūros centro Surv
+ iliškio skyriuje\n\nDaugiau: https://www.kedainiukulturoscentras.lt/rengi
+ niai/koncertas-diskoteka-muzika-ritmas-sokis/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Koncertas-diskoteka „Muzika. Ritmas. Šokis“
