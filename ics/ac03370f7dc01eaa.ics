@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ac03370f7dc01eaa@renginiaikedainiuose.lt
+DTSTAMP:20261230T221758Z
+DTSTART:20270131T080000Z
+DTEND:20270131T140000Z
+SUMMARY:Mugė Didžiosios išpirktuvės – KĖDAINIAI 2027
+LOCATION:Kėdainių arena\, J. Basanavičiaus g. 1A\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/muge-didziosios-ispirktuves-kedainia
+ i-2027/event-9882
+DESCRIPTION:Renginio adresas – J. Basanavičiaus g. 1A\, Kėdainiai Rengi
+ nio organizatorius – UAB „Festivus“ Pasitikite 2027-uosius atsinauji
+ nę! Jau 2027 m. sausio 31 d. Kėdainių arena taps didžiausia nuolaidų 
+ ir išskirtinių atradimų erdve mieste – čia sugrįžta tradicinė mug
+ ė „Didžiosios išpirktuvės“. Tai puiki proga pasinaudoti po Šventi
+ nėmis nuolaidomis (didžiajai daliai asortimento taikomos nuolaidos nuo 2
+ 0 %) ir tiesiai iš kūrėjų įsigyti kokybiškų gaminių.\n\nDaugiau: h
+ ttps://kedainiai.lt/renginiai/244/muge-didziosios-ispirktuves-kedainiai-20
+ 27/event-9882
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mugė Didžiosios išpirktuvės – KĖDAINIAI 2027
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7734fd5e3b178eed@renginiaikedainiuose.lt
+DTSTAMP:20261230T221758Z
+DTSTART:20270131T120000Z
+DTEND:20270131T133000Z
+SUMMARY:Tradicinė folkloro šventė „Kur Nevėžis teka“
+LOCATION:Kėdainių kultūros centro Kalnaberžės skyrius\, Beržų g. 60\
+ , Kalnaberžė\, Kėdainių r.
+URL:https://kedainiai.lt/renginiai/244/tradicine-folkloro-svente-kur-nevezi
+ s-teka/event-9845
+DESCRIPTION:Renginio adresas - Beržų g. 60\, Kalnaberžė\, Kėdainių r.
+  Renginio organizatorius - Kėdainių kultūros centro Kalnaberžės skyri
+ us *Nemokamas renginys\n\nDaugiau: https://kedainiai.lt/renginiai/244/trad
+ icine-folkloro-svente-kur-nevezis-teka/event-9845
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tradicinė folkloro šventė „Kur Nevėžis teka“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

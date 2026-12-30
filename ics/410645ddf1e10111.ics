@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Renginiai Kedainiu Rajone//LT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:410645ddf1e10111@renginiaikedainiuose.lt
+DTSTAMP:20261230T221758Z
+DTSTART:20270131T100000Z
+DTEND:20270131T113000Z
+SUMMARY:Pokalbių ciklo renginys „Šiuolaikinė animacija. Nuo sumanymo i
+ ki judančio vaizdo\, komiksai ir vizualiniai pasakojimai“
+LOCATION:Janinos Monkutės-Marks muziejus-galerija\, J. Basanavičiaus g. 4
+ 5\, Kėdainiai
+URL:https://kedainiai.lt/renginiai/244/pokalbiu-ciklo-renginys-siuolaikine-
+ animacija.-nuo-sumanymo-iki-judancio-vaizdo-komiksai-ir-vizualiniai-pasako
+ jimai/event-9825
+DESCRIPTION:Renginio adresas - J. Basanavičiaus g. 45\, Kėdainiai Rengini
+ o organizatorius - Janinos Monkutės - Marks muziejus-galerija *Renginys n
+ emokamas Dalyvauja doc. dr. Tomas Mitkus\, moderatorius prof. dr. Remigiju
+ s Venckus Daugiau informacijos\n\nDaugiau: https://kedainiai.lt/renginiai/
+ 244/pokalbiu-ciklo-renginys-siuolaikine-animacija.-nuo-sumanymo-iki-judanc
+ io-vaizdo-komiksai-ir-vizualiniai-pasakojimai/event-9825
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pokalbių ciklo renginys „Šiuolaikinė animacija. Nuo sumany
+ mo iki judančio vaizdo\, komiksai ir vizualiniai pasakojimai“
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
